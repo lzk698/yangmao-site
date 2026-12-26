@@ -1,0 +1,2077 @@
+{
+  "generated_at": "2026-12-26T23:19:17+08:00",
+  "timezone": "Asia/Shanghai",
+  "note": "只读聚合公开线报，不下单不领券。价格、优惠码、截止时间以原文和商家官方页面为准；标待核实的条目行动前务必核对。",
+  "items": [
+    {
+      "id": "78ccfe64d4d756ee",
+      "title": "DEATHLOOP",
+      "category": "game",
+      "obtain": "free",
+      "source": "Epic Games Store（官方）",
+      "source_url": "https://store.epicgames.com/zh-CN/p/deathloop",
+      "url": "https://store.epicgames.com/zh-CN/p/deathloop",
+      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "price_text": "免费领取",
+      "original_price_text": null,
+      "price_value": 0,
+      "currency": "CNY",
+      "baseline": "官方限免：限免期内免费领取，入库后永久保留",
+      "verification": "verified",
+      "verification_note": "已核实：Epic 官方接口显示当前限免，领取窗口见截止时间。（同款已合并 2 个来源）",
+      "published_at": "2026-12-25T16:00:00.000Z",
+      "starts_at": "2026-12-25T16:00:00.000Z",
+      "expires_at": "2026-12-26T16:00:00.000Z",
+      "collected_at": "2026-12-26T23:19:16+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "需要 Epic 账号领取，不需要付费"
+      },
+      "coupon": null,
+      "quality": 90,
+      "tags": [
+        "Epic",
+        "限免"
+      ],
+      "sources": [
+        {
+          "name": "Epic Games Store（官方）",
+          "url": "https://store.epicgames.com/zh-CN/p/deathloop"
+        },
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "156e2f591dab2d67",
+      "title": "Mystery Game 11 - Holiday Sale 2026",
+      "category": "game",
+      "obtain": "conditional",
+      "source": "Epic Games Store（官方）",
+      "source_url": "https://store.epicgames.com/zh-CN/p/[]",
+      "url": "https://store.epicgames.com/zh-CN/p/[]",
+      "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+      "price_text": "即将限免",
+      "original_price_text": null,
+      "price_value": 0,
+      "currency": "CNY",
+      "baseline": "官方预告：尚未开领，到开始时间后免费领取",
+      "verification": "verified",
+      "verification_note": "已核实：Epic 官方接口预告，尚未开领，不要提前当作可领福利。",
+      "published_at": null,
+      "starts_at": "2026-12-26T16:00:00.000Z",
+      "expires_at": "2026-12-27T16:00:00.000Z",
+      "collected_at": "2026-12-26T23:19:16+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "尚未开领，需要 Epic 账号"
+      },
+      "coupon": null,
+      "quality": 70,
+      "tags": [
+        "Epic",
+        "即将开领"
+      ],
+      "sources": [
+        {
+          "name": "Epic Games Store（官方）",
+          "url": "https://store.epicgames.com/zh-CN/p/[]"
+        }
+      ]
+    },
+    {
+      "id": "472f560184a7fca5",
+      "title": "Dual Chroma: Academy Carols",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $2.00",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $2.00，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2023-01-17T20:26:51+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/dual-chroma-academy-carols-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "9be9c1ae5c9c8c79",
+      "title": "GigaBash",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/gigabash-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $24.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $24.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-01-01T08:53:18+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/gigabash-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "3941f188f8eec313",
+      "title": "Sleep Demon",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway",
+      "url": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $1.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $1.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-07-01T20:24:19+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-01T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/sleep-demon-itchio-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "103879c7c5476704",
+      "title": "Dwarven Realms (Steam) Key Giveaway",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway",
+      "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $9.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $9.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-07-16T13:15:06+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/dwarven-realms-steam-key-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "17e119e0034da792",
+      "title": "Battle Ram",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/battle-ram-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $29.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $29.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-09-02T09:51:31+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/battle-ram-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "10158c24d997a048",
+      "title": "Best Plumber",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/best-plumber-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $29.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $29.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-09-25T13:41:01+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/best-plumber-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "c6462d6e70029001",
+      "title": "Last Room",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/last-room-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $29.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $29.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-10-19T11:58:10+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/last-room-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "ea5a78700d022b58",
+      "title": "ANCIENT EVIL",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/ancient-evil-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-10-26T11:04:23+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/ancient-evil-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "666f2c8d8bd81948",
+      "title": "My Darkest Witch",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-10-30T13:33:46+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/my-darkest-witch-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "ded16a613e1667b9",
+      "title": "Mysterious House",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/mysterious-house-pc-giveaway",
+      "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $0.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $0.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-11-27T08:53:52+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/mysterious-house-pc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "628d5e70c1bcfa4e",
+      "title": "Rulebound",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/rulebound-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-11-27T18:10:28+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/rulebound-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "9100a93db13ec10a",
+      "title": "Wondering Heart",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/wondering-heart-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1a056d75138.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-09T20:50:37+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-09T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/wondering-heart-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "dfa2a93028e9cf70",
+      "title": "PInlody Midnight Gold",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/pinlody-midnight-gold-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b1a077733ee3.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-09T20:59:19+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-09T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/pinlody-midnight-gold-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "b524f35947ac0a01",
+      "title": "Will Glow the Wisp",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/will-glow-the-wisp-itchio",
+      "url": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+      "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $2.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $2.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-11T10:38:44+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:59+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/will-glow-the-wisp-itchio"
+        }
+      ]
+    },
+    {
+      "id": "2ba7305c2e0f0c86",
+      "title": "Bunnyhop",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-14T17:50:51+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/bunnyhop-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "218d5f2ef2444dbe",
+      "title": "Courier of the Dead",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-15T18:42:05+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-03T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/courier-of-the-dead-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "a406bbf627252ac7",
+      "title": "Train Simulator Classic: The Holiday Express (Steam) DLC Giveaway",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
+      "url": "https://www.gamerpower.com/open/train-simulator-classic-the-holiday-express-steam-dlc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b242e656655f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-17T13:51:53+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-04T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "DLC"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/train-simulator-classic-the-holiday-express-steam-dlc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "c3772871c1f20e14",
+      "title": "Train Sim World 7: Metrolink Holiday Train Pack",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
+      "url": "https://www.gamerpower.com/open/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2430b10066f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $5.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $5.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-17T13:57:53+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-04T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "DLC"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/train-sim-world-7-metrolink-holiday-train-pack-steam-dlc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "51b5866e7423474a",
+      "title": "Avatar Legends: Tagah Character Pack (Steam) DLC Giveaway",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+      "url": "https://www.gamerpower.com/open/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2963e6cb90f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-21T12:39:16+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-27T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "DLC"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/avatar-legends-the-fighting-game-tagah-character-pack-steam-dlc-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "1855e5b635d84483",
+      "title": "Let My Family In Playtest (Steam) Key Giveaway",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/let-my-family-in-playtest-steam-key-giveaway",
+      "url": "https://www.gamerpower.com/open/let-my-family-in-playtest-steam-key-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b29eabd38e96.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": "USD",
+      "baseline": "待核实",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-21T22:13:01+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "Early Access"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/let-my-family-in-playtest-steam-key-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "52a0a1362b7a30ed",
+      "title": "Teach My Little Sister How To Drive Playtest (Steam) Key Giveaway",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "url": "https://www.gamerpower.com/open/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b29ec75bb76f.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": "USD",
+      "baseline": "待核实",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-21T22:20:21+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam",
+        "Early Access"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/teach-my-little-sister-how-to-drive-playtest-steam-key-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "196884f9cdd10b23",
+      "title": "Maze Burrow",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/maze-burrow-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69299d3b3bc10.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $2.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $2.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T08:01:47+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/maze-burrow-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "3162bb04bf0e9cd8",
+      "title": "The Lost Painter",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway",
+      "url": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $2.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $2.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T08:07:10+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-01T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/the-lost-painter-itchio-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "d4d1932b0de3119e",
+      "title": "Madness Inside",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T09:03:43+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:59+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/madness-inside-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "5c011d8ed2f83a14",
+      "title": "Liminal Space Holiday",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $3.00",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $3.00，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T09:13:46+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-01T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/liminal-space-holiday-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "8efb926059711093",
+      "title": "Assassin at Crimson Keep",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/assassin-at-crimson-keep",
+      "url": "https://www.gamerpower.com/open/assassin-at-crimson-keep",
+      "image": "https://www.gamerpower.com/offers/1b/62e41a3c35b09.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $4.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $4.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T09:20:43+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:59+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/assassin-at-crimson-keep"
+        }
+      ]
+    },
+    {
+      "id": "927d427452225cfa",
+      "title": "Easy as Pi",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/easy-as-pi-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e80da49f74.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $3.14",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $3.14，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T09:42:34+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/easy-as-pi-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "1c447a87e52460bb",
+      "title": "Liminal Lane",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $1.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $1.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T14:20:40+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-01T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/liminal-lane-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "87fa454f07bf7529",
+      "title": "Dire Echo",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/dire-echo-itchio-giveaway",
+      "url": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $5.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $5.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T14:53:19+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/dire-echo-itchio-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "1d375b7e4a060571",
+      "title": "NIGHTBELL",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/nightbell-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $3.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $3.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-23T15:49:40+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-31T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/nightbell-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "a65bd9aa92f06a02",
+      "title": "Exit Limbo: Opening",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/exit-limbo-opening-pc",
+      "url": "https://www.gamerpower.com/open/exit-limbo-opening-pc",
+      "image": "https://www.gamerpower.com/offers/1b/6079878af2b57.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $6.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $6.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T08:36:43+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, DRM-Free",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/exit-limbo-opening-pc"
+        }
+      ]
+    },
+    {
+      "id": "071bbd20830adc63",
+      "title": "What Happened to Squad 7",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/what-happened-to-squad-7-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e829d24553.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $1.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $1.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T08:37:00+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/what-happened-to-squad-7-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "3ac7591a1f8c8247",
+      "title": "Hotdog Killer",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $3.50",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $3.50，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T09:37:18+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-01T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/hotdog-killer-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "4a67a88be506fda8",
+      "title": "Labyrinthine Dreams",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway",
+      "url": "https://www.gamerpower.com/open/labyrinthine-dreams-itch-io-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e85f969f1b.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $5.00",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $5.00，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T09:37:18+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-05T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Itch.io",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/labyrinthine-dreams-itch-io-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "8d907619c3d16da2",
+      "title": "Memoria",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/memoria-gog-giveaway",
+      "url": "https://www.gamerpower.com/open/memoria-gog-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $19.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $19.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T09:38:18+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-28T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, GOG",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/memoria-gog-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "9201f1c4b67abd31",
+      "title": "The Seven Enchantments",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $9.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $9.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T17:02:30+08:00",
+      "starts_at": null,
+      "expires_at": "2026-12-29T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/the-seven-enchantments-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "05af0ec037c654b3",
+      "title": "Path of Exile 2: Conquerors of Wraeclast Mystery Box Giveaway",
+      "category": "software",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "url": "https://www.gamerpower.com/open/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/6b2f1005a7835.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": "USD",
+      "baseline": "待核实",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T19:57:38+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-08T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Steam, Epic Games Store, Playstation 5, Xbox Series X|S",
+        "DLC"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/path-of-exile-2-conquerors-of-wraeclast-mystery-box-pc-ps5-xbox-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "45293679dd4f8011",
+      "title": "Together After Dark",
+      "category": "game",
+      "obtain": "free",
+      "source": "GamerPower（聚合线报）",
+      "source_url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway",
+      "url": "https://www.gamerpower.com/open/together-after-dark-epic-games-giveaway",
+      "image": "https://www.gamerpower.com/offers/1b/69cafab460c8e.jpg",
+      "price_text": "免费领取（聚合线报）",
+      "original_price_text": "标称价值 $2.99",
+      "price_value": 0,
+      "currency": "USD",
+      "baseline": "聚合站标称价值 $2.99，未核对商店原价",
+      "verification": "unverified",
+      "verification_note": "待核实：GamerPower 聚合线报，领取前请在目标商店官方页面确认仍可免费领取。",
+      "published_at": "2026-12-25T21:16:39+08:00",
+      "starts_at": null,
+      "expires_at": "2027-01-02T23:59:00+08:00",
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "通常需要对应平台账号领取"
+      },
+      "coupon": null,
+      "quality": 60,
+      "tags": [
+        "PC, Epic Games Store",
+        "Game"
+      ],
+      "sources": [
+        {
+          "name": "GamerPower（聚合线报）",
+          "url": "https://www.gamerpower.com/together-after-dark-epic-games-giveaway"
+        }
+      ]
+    },
+    {
+      "id": "59e8da9b2372860c",
+      "title": "Beyond Compare 26 年 Coupon 来了",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1258673",
+      "url": "https://www.v2ex.com/t/1258673",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-11-21T00:31:14+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1258673"
+        }
+      ]
+    },
+    {
+      "id": "71d3970a217db311",
+      "title": "深圳中行微信立减金，数字人民币支付 1 元抽取 2-288 借记卡微信立减金，现在好像最低 40.01-20",
+      "category": "bank",
+      "obtain": "conditional",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1260237",
+      "url": "https://www.v2ex.com/t/1260237",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-11-27T10:53:51+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1260237"
+        }
+      ]
+    },
+    {
+      "id": "99ff2c551e36bc9c",
+      "title": "开了个 AI / VPS 羊毛 Telegram 频道，只推实测过的免费额度",
+      "category": "ai",
+      "obtain": "free",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1261740",
+      "url": "https://www.v2ex.com/t/1261740",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-03T01:21:24+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1261740"
+        }
+      ]
+    },
+    {
+      "id": "b48fa509eb2ebb23",
+      "title": "MUSE 免费 150 亿互助",
+      "category": "ai",
+      "obtain": "free",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1262766",
+      "url": "https://www.v2ex.com/t/1262766",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-07T14:28:44+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1262766"
+        }
+      ]
+    },
+    {
+      "id": "e9286b39dcefe389",
+      "title": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
+      "category": "ai",
+      "obtain": "free",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1263432",
+      "url": "https://www.v2ex.com/t/1263432",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-09T19:35:21+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1263432"
+        }
+      ]
+    },
+    {
+      "id": "7e6399a2e322cde4",
+      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+      "category": "software",
+      "obtain": "free",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1263466",
+      "url": "https://www.v2ex.com/t/1263466",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-10T00:29:46+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1263466"
+        }
+      ]
+    },
+    {
+      "id": "b552cd7ec5925e54",
+      "title": "上海联通可以领取 0 元 70G",
+      "category": "software",
+      "obtain": "conditional",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1263501",
+      "url": "https://www.v2ex.com/t/1263501",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-10T09:43:42+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1263501"
+        }
+      ]
+    },
+    {
+      "id": "282d9a775eeae601",
+      "title": "115 网盘现在可以领免费空间（非推广）",
+      "category": "software",
+      "obtain": "promo",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1263525",
+      "url": "https://www.v2ex.com/t/1263525",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-10T10:14:42+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1263525"
+        }
+      ]
+    },
+    {
+      "id": "2629f9ae18837f5f",
+      "title": "115 网盘又送空间了，免费领取最高 90tb",
+      "category": "software",
+      "obtain": "free",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1263582",
+      "url": "https://www.v2ex.com/t/1263582",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-10T12:15:34+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1263582"
+        }
+      ]
+    },
+    {
+      "id": "bede57310c9c6b02",
+      "title": "🎁 福利帖｜三个人共用一个店铺环境＝连坐？LiliBrowser 三级权限＋一键回收，不限成员不限环境还不额外收费",
+      "category": "shopping",
+      "obtain": "promo",
+      "source": "V2EX 优惠信息（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1266589",
+      "url": "https://www.v2ex.com/t/1266589",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：社区线报，未核对官方活动页",
+      "verification": "unverified",
+      "verification_note": "待核实：社区线报，行动前请读原文回复确认是否已失效，并到官方页面核对。",
+      "published_at": "2026-12-22T11:56:10+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:19:17+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "V2EX"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 优惠信息（社区线报）",
+          "url": "https://www.v2ex.com/t/1266589"
+        }
+      ]
+    }
+  ],
+  "picks": [],
+  "entry_cards": [
+    {
+      "category": "shopping",
+      "id": "entry-smzdm",
+      "note": "购物好价主力源，无可靠公开接口，本站不抓取其内容。点开看全部好价，用精选值/不值票数作质量旁证，下单前到商家页核价核库存。",
+      "obtain": "paid",
+      "source": "什么值得买（来源入口）",
+      "title": "什么值得买 · 全部好价",
+      "url": "https://faxian.smzdm.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "shopping",
+      "id": "entry-manmanbuy",
+      "note": "判断是不是历史低价先来这里查价格曲线。说不出比较基准的便宜不算好价。",
+      "obtain": "paid",
+      "source": "慢慢买（来源入口）",
+      "title": "慢慢买 · 历史价格核对",
+      "url": "https://www.manmanbuy.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-linuxdo",
+      "note": "AI 免费额度、API 试用、学生优惠线报集中地，部分内容需要登录，本站不带 cookie 抓取。领取前核对官方活动页的额度和有效期。",
+      "obtain": "conditional",
+      "source": "LINUX DO（来源入口）",
+      "title": "LINUX DO · 福利羊毛板块",
+      "url": "https://linux.do/",
+      "verification": "unverified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-v2ex-ai",
+      "note": "本站已自动抓取该节点线报并标待核实。行动前读原文回复，确认没有已失效。",
+      "obtain": "conditional",
+      "source": "V2EX（来源入口）",
+      "title": "V2EX · 优惠信息节点",
+      "url": "https://www.v2ex.com/go/deals",
+      "verification": "unverified"
+    },
+    {
+      "category": "bank",
+      "id": "entry-iqnew",
+      "note": "银行立减金、话费充值、红包抽奖线报源，无可靠公开接口，本站不抓取其内容。领取前到银行或运营商官方页面核对门槛和有效期。",
+      "obtain": "conditional",
+      "source": "爱Q生活网（来源入口）",
+      "title": "爱Q生活网 · 银行立减金 / 话费红包",
+      "url": "https://www.iqnew.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "game",
+      "id": "entry-epic",
+      "note": "本站自动抓取官方接口并标已核实。限免期内领取入库后永久保留。",
+      "obtain": "free",
+      "source": "Epic Games Store（官方入口）",
+      "title": "Epic Games Store · 每周免费游戏",
+      "url": "https://store.epicgames.com/zh-CN/free-games",
+      "verification": "verified"
+    },
+    {
+      "category": "game",
+      "id": "entry-gamerpower",
+      "note": "本站自动抓取其公开接口，条目标待核实，领取前到目标商店官方页面确认。",
+      "obtain": "free",
+      "source": "GamerPower（来源入口）",
+      "title": "GamerPower · 免费游戏聚合",
+      "url": "https://www.gamerpower.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "software",
+      "id": "entry-software",
+      "note": "软件会员羊毛先走正规路径：商家官方活动页、首单或会员价、学生优惠、银行支付立减。要求填个人信息才解锁的优惠码直接当风险处理。",
+      "obtain": "trial",
+      "source": "官方优惠路径（入口说明）",
+      "title": "软件会员 · 先查官方学生/首单优惠",
+      "url": "https://www.v2ex.com/go/deals",
+      "verification": "unverified"
+    }
+  ],
+  "sources": [
+    {
+      "id": "epic",
+      "name": "Epic Games Store（官方）",
+      "url": "https://store.epicgames.com/zh-CN/free-games",
+      "cadence": "官方接口，约每 6 小时刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 2,
+      "last_attempt_at": "2026-12-26T23:19:16+08:00",
+      "last_success_at": "2026-12-26T23:19:16+08:00",
+      "message": "抓取成功 2 条"
+    },
+    {
+      "id": "gamerpower",
+      "name": "GamerPower（聚合线报）",
+      "url": "https://www.gamerpower.com/",
+      "cadence": "聚合接口，约每 6 小时刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 40,
+      "last_attempt_at": "2026-12-26T23:19:16+08:00",
+      "last_success_at": "2026-12-26T23:19:17+08:00",
+      "message": "抓取成功 40 条"
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX 优惠信息（社区线报）",
+      "url": "https://www.v2ex.com/go/deals",
+      "cadence": "社区节点，一天一到两次",
+      "ok": true,
+      "blocked": false,
+      "count": 10,
+      "last_attempt_at": "2026-12-26T23:19:17+08:00",
+      "last_success_at": "2026-12-26T23:19:17+08:00",
+      "message": "抓取成功 10 条"
+    }
+  ],
+  "stats": {
+    "total": 50,
+    "expired_dropped": 1,
+    "picks": 0
+  }
+}
