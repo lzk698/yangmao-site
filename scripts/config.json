@@ -139,6 +139,66 @@
       "title": "Steam · 特惠专区",
       "url": "https://store.steampowered.com/specials",
       "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-proton-vpn",
+      "note": "官方免费版入口：免费层有服务器与功能限制，额度和限制以官方页面为准。注册时只在 protonvpn.com 官方域名操作，谨防仿冒站。",
+      "obtain": "free",
+      "source": "Proton VPN（官方入口）",
+      "title": "Proton VPN · 官方免费版",
+      "url": "https://protonvpn.com/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-windscribe",
+      "note": "官方有免费层（流量额度以官方页面为准，注册邮箱等条件见原文）。付费前先核对续费价，不要只看首期价。",
+      "obtain": "conditional",
+      "source": "Windscribe（官方入口）",
+      "title": "Windscribe · 免费层 / 升级页",
+      "url": "https://windscribe.com/upgrade",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-privado-vpn",
+      "note": "官方免费版入口：免费层流量与服务器限制以官方页面为准。",
+      "obtain": "free",
+      "source": "PrivadoVPN（官方入口）",
+      "title": "PrivadoVPN · 官方免费版",
+      "url": "https://privadovpn.com/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-hide-me",
+      "note": "官方免费版入口：免费层流量与服务器限制以官方页面为准。",
+      "obtain": "free",
+      "source": "hide.me（官方入口）",
+      "title": "hide.me · 官方免费版",
+      "url": "https://hide.me/en/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-mullvad",
+      "note": "官方定价页：无免费层，价格与退款政策以官方页面为准。线报里的 Mullvad 折扣多为第三方转售，核对来源再付款。",
+      "obtain": "paid",
+      "source": "Mullvad（官方入口）",
+      "title": "Mullvad · 官方定价",
+      "url": "https://mullvad.net/en/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-ivpn",
+      "note": "官方定价页：套餐与试用/退款政策以官方页面为准，不轻信第三方优惠码站。",
+      "obtain": "paid",
+      "source": "IVPN（官方入口）",
+      "title": "IVPN · 官方定价",
+      "url": "https://www.ivpn.net/en/pricing/",
+      "verification": "verified"
     }
   ],
   "rss_feeds": [

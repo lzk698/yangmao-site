@@ -10,6 +10,9 @@ GitHub 项目的数据源清单扩源，只借鉴公开源与组织方式，不�
   - 中文线报：V2EX 优惠+推广、NodeSeek、小众软件、异次元、果核剥壳
     （按关键词分到 AI/银行话费/软件/购物，待核实）
   - 软件限免：Giveaway of the Day、SharewareOnSale、LowEndTalk VPS 优惠
+  - VPN：Slickdeals VPN 搜索 RSS、StackSocial/LowEndBox 关键词过滤、
+    Reddit r/VPNDeals（实测 404，如实标状态）；现有中文线报源按
+    VPN 关键词（机场/梯子/品牌名等）分流进 VPN 频道
   - LINUX DO 福利羊毛（经 Jina Reader，被拦时如实标状态）
   - scripts/config.json 里配置的 RSS 源（可选）
 
@@ -42,7 +45,7 @@ TZ = timezone(timedelta(hours=8))  # Asia/Shanghai
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 TIMEOUT = 25
 
-CATEGORIES = ["freebie", "shopping", "ai", "game", "bank", "software"]
+CATEGORIES = ["freebie", "shopping", "ai", "game", "bank", "software", "vpn"]
 OBTAINS = ["free", "conditional", "lottery", "trial", "promo", "paid"]
 
 
@@ -213,12 +216,20 @@ def fetch_gamerpower():
 # ---------------------------------------------------------------- V2EX
 AI_WORDS = ["ai", "gpt", "claude", "gemini", "token", "api", "模型", "额度", "openai", "deepseek", "cursor", "copilot"]
 BANK_WORDS = ["银行", "话费", "立减金", "红包", "银联", "信用卡", "借记卡", "支付宝", "微信支付", "云闪付", "数字人民币"]
-SOFTWARE_WORDS = ["会员", "网盘", "空间", "软件", "授权", "订阅", "vpn", "域名", "服务器", "vps", "流量", "115", "夸克"]
+SOFTWARE_WORDS = ["会员", "网盘", "空间", "软件", "授权", "订阅", "域名", "服务器", "vps", "流量", "115", "夸克"]
+# VPN 频道关键词：品牌名 + 机场/梯子等中文线报黑话；「节点」太泛（VPS 帖也常用），
+# 只认「vpn节点/代理节点」这类组合，避免软件频道被 VPS 帖冲进 VPN 频道
+VPN_WORDS = ["vpn", "机场", "梯子", "wireguard", "openvpn", "shadowsocks", "v2ray",
+             "xray", "trojan", "翻墙", "科学上网", "vpn节点", "代理节点",
+             "proton vpn", "mullvad", "nordvpn", "surfshark", "expressvpn",
+             "ivpn", "windscribe", "privado", "tunnelbear", "adguard vpn"]
 
 
 def classify_v2ex(title, content):
     text = f"{title} {content}".lower()
-    if any(w in text for w in AI_WORDS):
+    if any(w in text for w in VPN_WORDS):
+        category = "vpn"
+    elif any(w in text for w in AI_WORDS):
         category = "ai"
     elif any(w in text for w in BANK_WORDS):
         category = "bank"
@@ -281,7 +292,9 @@ PIRACY_WORDS = ["破解", "直装", "免激活", "绿色版破解", "注册机",
 def classify_text(title, content="", default="shopping"):
     """双轴分类：先类目后获取方式。关键词规则，不做真伪判定。"""
     text = f"{title} {content}".lower()
-    if any(w in text for w in AI_WORDS):
+    if any(w in text for w in VPN_WORDS):
+        category = "vpn"
+    elif any(w in text for w in AI_WORDS):
         category = "ai"
     elif any(w in text for w in BANK_WORDS):
         category = "bank"
@@ -361,7 +374,8 @@ def rss_source(url, *, source_name, default_category, limit, quality,
                deal_filter=False, default_obtain=None, price_currency=None,
                baseline="待核实：线报源，未核对商家或官方页面",
                note="待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-               max_age_days=None):
+               max_age_days=None, require_title_words=None, force_category=None,
+               exclude_title_words=None):
     items = []
     for e in fetch_rss_items(url):
         text = f"{e['title']} {e['desc']}".lower()
@@ -369,6 +383,10 @@ def rss_source(url, *, source_name, default_category, limit, quality,
             continue  # 不收录破解类内容
         if deal_filter and not any(w in text for w in DEAL_WORDS):
             continue
+        if require_title_words and not any(w in e["title"].lower() for w in require_title_words):
+            continue
+        if exclude_title_words and any(w in e["title"].lower() for w in exclude_title_words):
+            continue  # 如 VPN 路由器/杀毒软件捆绑，不算 VPN 订阅优惠
         if max_age_days and e["published"]:
             try:
                 if datetime.now(TZ) - datetime.fromisoformat(e["published"]) > timedelta(days=max_age_days):
@@ -376,6 +394,8 @@ def rss_source(url, *, source_name, default_category, limit, quality,
             except ValueError:
                 pass
         category, obtain = classify_text(e["title"], e["desc"], default_category)
+        if force_category:
+            category = force_category
         if default_obtain:
             obtain = default_obtain
         price_text, price_value = "见原文", None
@@ -716,6 +736,36 @@ def main():
          lambda: rss_source("https://keylol.com/forum.php?mod=rss",
                             source_name="其乐 Keylol（社区线报）", default_category="game",
                             limit=10, quality=45, deal_filter=True)),
+        ("slickdeals-vpn", "Slickdeals VPN 好价（线报 RSS）", "https://slickdeals.net/",
+         "RSS，约每 6 小时刷新",
+         lambda: rss_source("https://slickdeals.net/newsearch.php?q=vpn&searcharea=deals&searchin=first&rss=1",
+                            source_name="Slickdeals VPN（海外线报）", default_category="vpn",
+                            limit=15, quality=55, price_currency="USD", default_obtain="paid",
+                            require_title_words=VPN_WORDS, force_category="vpn",
+                            exclude_title_words=["router", "路由器", "antivirus", "norton", "eset"],
+                            baseline="待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+                            note="待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。")),
+        ("stacksocial-vpn", "StackSocial VPN 优惠（线报 RSS）", "https://www.stacksocial.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://www.stacksocial.com/feed",
+                            source_name="StackSocial（海外线报）", default_category="vpn",
+                            limit=10, quality=45, price_currency="USD", default_obtain="paid",
+                            require_title_words=VPN_WORDS, force_category="vpn",
+                            baseline="待核实：StackSocial 标价，未核对原价与授权期限",
+                            note="待核实：StackSocial 终身/长期授权类 VPN 优惠，授权期限、设备数与商家存续风险下单前核对。")),
+        ("lowendbox-vpn", "LowEndBox VPN/VPS 优惠（线报 RSS）", "https://lowendbox.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://lowendbox.com/feed/",
+                            source_name="LowEndBox（线报）", default_category="vpn",
+                            limit=10, quality=40, price_currency="USD", default_obtain="paid",
+                            require_title_words=VPN_WORDS, force_category="vpn",
+                            baseline="待核实：商家自荐帖，库存与续费价以原文和商家页为准")),
+        ("reddit-vpndeals", "Reddit r/VPNDeals（社区线报）", "https://www.reddit.com/r/VPNDeals/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://www.reddit.com/r/VPNDeals/.rss",
+                            source_name="Reddit r/VPNDeals（社区线报）", default_category="vpn",
+                            limit=15, quality=45, force_category="vpn",
+                            baseline="待核实：社区线报，未核对商家页面")),
     ]
     for feed in config.get("rss_feeds", []):
         if feed.get("enabled"):
