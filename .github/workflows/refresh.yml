@@ -2,8 +2,9 @@ name: Refresh deals and deploy
 
 on:
   schedule:
-    # 每 6 小时刷新一次（UTC 01/07/13/19 点 ≈ 北京时间 09/15/21/03 点）
-    - cron: "0 1,7,13,19 * * *"
+    # 每天北京时间早上 8 点刷新一次（UTC 00:00 = 北京时间 08:00）。
+    # GitHub Actions 定时任务可能有几分钟延迟，实际刷新时间以 Actions 记录为准。
+    - cron: "0 0 * * *"
   workflow_dispatch:
 
 permissions:
