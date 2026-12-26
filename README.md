@@ -32,7 +32,7 @@ yangmao-site/
 │   ├── fetch_deals.py          # 抓取脚本，只用 Python 标准库
 │   └── config.json             # 可配置 RSS 源 + 来源入口卡片
 ├── .github/workflows/
-│   ├── refresh.yml             # 每 6 小时抓数据、提交、部署 Pages
+│   ├── refresh.yml             # 每天早上 8 点（北京时间）抓数据、提交、部署 Pages
 │   └── pages.yml               # push 到 main 时部署 Pages
 ├── wrangler.toml               # Cloudflare Pages 配置（可选）
 ├── _headers                    # Cloudflare Pages 缓存/安全头
@@ -61,6 +61,10 @@ yangmao-site/
 | StackSocial / LowEndBox | RSS 按 VPN 关键词过滤 | 线报，待核实；终身授权类注意授权期限与商家存续风险 |
 | Reddit r/VPNDeals | RSS（实测 404 被拦） | 如实标来源状态，不伪造；恢复后自动收录 |
 | Proton VPN / Windscribe / PrivadoVPN / hide.me / Mullvad / IVPN | 官方免费版/定价入口卡片 | 官方入口，免费层额度与限制以官方页面为准；谨防仿冒站 |
+| OpenAI 官方博客 | 官方 RSS，标题命中价格/订阅/额度/限额/重置等关键词才收（限 5 条、近 120 天） | 官方公告；价格与额度口径以原文和官方定价页为准 |
+| Google AI 官方博客 / DeepMind 博客 | 官方 RSS，同上关键词过滤 | 官方公告；Gemini 订阅价与限额以官方定价/限额页为准 |
+| Claude 官方博客 | 官方 RSS，同上关键词过滤（Anthropic 新闻页无公开 RSS） | 官方公告；Claude 订阅价与限额重置规则以官方页面为准 |
+| Codex / Gemini / Claude 定价与限额 | 官方定价页 + 官方限额说明入口卡片 | 官方入口；价格、5 小时/每周限额与重置规则以官方为准，个人重置时间登录后在各自用量页查看，本站不伪造倒计时 |
 | RSS（可选） | `scripts/config.json` 里配置，默认关闭 | 待核实 |
 | 什么值得买 / 慢慢买 / 爱Q生活网 / 赚客吧 / 0818团 / 云闪付 / 运营商 | 无可靠公开接口，只放来源入口卡片 | 不抓取、不伪造具体优惠，点开自己核对；银行话费无公开 feed，靠线报分流 + 官方入口 |
 
@@ -100,7 +104,7 @@ python3 -m http.server 8000           # 起静态服务器
 3. 仓库 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**。
 4. 等 Actions 里的 `Deploy to GitHub Pages` 跑完，网址形如
    `https://<你的用户名>.github.io/<仓库名>/`。
-5. 之后 `refresh.yml` 每 6 小时自动抓数据、提交 `data/deals.json` 并重新部署，
+5. 之后 `refresh.yml` 每天早上 8 点（北京时间）自动抓数据、提交 `data/deals.json` 并重新部署，
    不需要任何密钥（用仓库自带的 `GITHUB_TOKEN`，工作流已声明所需权限）。
 
 注意：定时工作流只在默认分支上运行；仓库长期无活动时 GitHub 可能暂停定时任务，
@@ -127,8 +131,9 @@ python3 -m http.server 8000           # 起静态服务器
 
 ## 数据刷新机制
 
-- GitHub Actions `refresh.yml` 每 6 小时（UTC 01/07/13/19 点，
-  约北京时间 09/15/21/03 点）运行 `scripts/fetch_deals.py`。
+- GitHub Actions `refresh.yml` 每天北京时间早上 8 点（cron `0 0 * * *`，
+  即 UTC 00:00）运行 `scripts/fetch_deals.py`；GitHub 定时任务可能有
+  几分钟延迟，实际时间以 Actions 记录为准。
 - 脚本只用 Python 标准库，抓公开免登录接口，做去重合并、过期清理、
   来源状态记录和今日精选五道闸，写回 `data/deals.json` 并提交。
 - 全部源都失败时脚本以非零退出让 CI 显眼报错，但 `deals.json`
