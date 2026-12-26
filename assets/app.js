@@ -10,6 +10,7 @@ const CATEGORIES = [
   ["game", "🎮 游戏限免"],
   ["bank", "🏦 银行话费"],
   ["software", "💿 软件会员"],
+  ["vpn", "🔐 VPN"],
   ["daily", "📰 省钱日报"],
   ["coupon", "🎟️ 优惠码"],
 ];
@@ -241,7 +242,7 @@ function renderContent() {
 
   if (state.tab === "coupon") {
     const withCoupon = sortItems(applyFilters(items.filter(i => i.coupon)));
-    const paths = entries.filter(e => ["shopping", "software", "bank"].includes(e.category));
+    const paths = entries.filter(e => ["shopping", "software", "bank", "vpn"].includes(e.category));
     box.innerHTML = `<h2 class="group-title">🎟️ 优惠码区</h2>
       <div class="panel"><div class="kv">本站不编造优惠码。带码条目必须逐项核对<b>过期时间、最低消费、排除商品、地区限制</b>，四项至少三项有据才标已核验，未公布就写未公布。要求填个人信息才解锁的码、无来源无日期的码，直接当风险处理。</div></div>`
       + (withCoupon.length
