@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:47:57+08:00",
+  "generated_at": "2026-12-26T23:56:43+08:00",
   "timezone": "Asia/Shanghai",
   "note": "只读聚合公开线报，不下单不领券。价格、优惠码、截止时间以原文和商家官方页面为准；标待核实的条目行动前务必核对。",
   "items": [
@@ -22,7 +22,7 @@
       "published_at": "2026-12-25T16:00:00.000Z",
       "starts_at": "2026-12-25T16:00:00.000Z",
       "expires_at": "2026-12-26T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:47:40+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -65,7 +65,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -104,7 +104,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -121,45 +121,6 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/1086940"
-        }
-      ]
-    },
-    {
-      "id": "04ef4fc7de3f97e5",
-      "title": "Stardew Valley",
-      "category": "game",
-      "obtain": "paid",
-      "source": "Steam 商店（官方）",
-      "source_url": "https://store.steampowered.com/app/413150",
-      "url": "https://store.steampowered.com/app/413150",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-      "price_text": "¥28.80",
-      "original_price_text": "原价 ¥48.00",
-      "price_value": 28.8,
-      "currency": "CNY",
-      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
-      "verification": "verified",
-      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
-      "conditions": {
-        "need_bundle": false,
-        "need_membership": false,
-        "need_payment": null,
-        "note": "需要 Steam 账号，国区价格"
-      },
-      "coupon": null,
-      "quality": 75,
-      "tags": [
-        "Steam",
-        "-40%"
-      ],
-      "sources": [
-        {
-          "name": "Steam 商店（官方）",
-          "url": "https://store.steampowered.com/app/413150"
         }
       ]
     },
@@ -182,7 +143,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -199,6 +160,45 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/3240220"
+        }
+      ]
+    },
+    {
+      "id": "04ef4fc7de3f97e5",
+      "title": "Stardew Valley",
+      "category": "game",
+      "obtain": "paid",
+      "source": "Steam 商店（官方）",
+      "source_url": "https://store.steampowered.com/app/413150",
+      "url": "https://store.steampowered.com/app/413150",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "price_text": "¥28.80",
+      "original_price_text": "原价 ¥48.00",
+      "price_value": 28.8,
+      "currency": "CNY",
+      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
+      "verification": "verified",
+      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
+      "published_at": null,
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:26+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "需要 Steam 账号，国区价格"
+      },
+      "coupon": null,
+      "quality": 75,
+      "tags": [
+        "Steam",
+        "-40%"
+      ],
+      "sources": [
+        {
+          "name": "Steam 商店（官方）",
+          "url": "https://store.steampowered.com/app/413150"
         }
       ]
     },
@@ -221,7 +221,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -238,45 +238,6 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/1326470"
-        }
-      ]
-    },
-    {
-      "id": "152a884f7c1d1412",
-      "title": "双影奇境",
-      "category": "game",
-      "obtain": "paid",
-      "source": "Steam 商店（官方）",
-      "source_url": "https://store.steampowered.com/app/2001120",
-      "url": "https://store.steampowered.com/app/2001120",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
-      "price_text": "¥118.80",
-      "original_price_text": "原价 ¥198.00",
-      "price_value": 118.8,
-      "currency": "CNY",
-      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
-      "verification": "verified",
-      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
-      "conditions": {
-        "need_bundle": false,
-        "need_membership": false,
-        "need_payment": null,
-        "note": "需要 Steam 账号，国区价格"
-      },
-      "coupon": null,
-      "quality": 75,
-      "tags": [
-        "Steam",
-        "-40%"
-      ],
-      "sources": [
-        {
-          "name": "Steam 商店（官方）",
-          "url": "https://store.steampowered.com/app/2001120"
         }
       ]
     },
@@ -299,7 +260,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -316,6 +277,45 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/1245620"
+        }
+      ]
+    },
+    {
+      "id": "152a884f7c1d1412",
+      "title": "双影奇境",
+      "category": "game",
+      "obtain": "paid",
+      "source": "Steam 商店（官方）",
+      "source_url": "https://store.steampowered.com/app/2001120",
+      "url": "https://store.steampowered.com/app/2001120",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+      "price_text": "¥118.80",
+      "original_price_text": "原价 ¥198.00",
+      "price_value": 118.8,
+      "currency": "CNY",
+      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
+      "verification": "verified",
+      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
+      "published_at": null,
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:26+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "需要 Steam 账号，国区价格"
+      },
+      "coupon": null,
+      "quality": 75,
+      "tags": [
+        "Steam",
+        "-40%"
+      ],
+      "sources": [
+        {
+          "name": "Steam 商店（官方）",
+          "url": "https://store.steampowered.com/app/2001120"
         }
       ]
     },
@@ -338,7 +338,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -377,7 +377,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -416,7 +416,7 @@
       "published_at": null,
       "starts_at": "2026-12-27T16:00:00.000Z",
       "expires_at": "2026-12-28T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:47:40+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -455,7 +455,7 @@
       "published_at": null,
       "starts_at": "2026-12-26T16:00:00.000Z",
       "expires_at": "2026-12-27T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:47:40+08:00",
+      "collected_at": "2026-12-26T23:56:26+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -494,7 +494,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -534,7 +534,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -574,7 +574,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -614,7 +614,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -654,7 +654,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -694,7 +694,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:41+08:00",
+      "collected_at": "2026-12-26T23:56:27+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -734,7 +734,7 @@
       "published_at": "2026-11-27T08:53:52+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -773,7 +773,7 @@
       "published_at": "2026-11-27T18:10:28+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -812,7 +812,7 @@
       "published_at": "2026-12-09T20:50:37+08:00",
       "starts_at": null,
       "expires_at": "2027-01-09T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -851,7 +851,7 @@
       "published_at": "2026-12-09T20:59:19+08:00",
       "starts_at": null,
       "expires_at": "2027-01-09T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -890,7 +890,7 @@
       "published_at": "2026-12-11T10:38:44+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -929,7 +929,7 @@
       "published_at": "2026-12-14T17:50:51+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -968,7 +968,7 @@
       "published_at": "2026-12-15T18:42:05+08:00",
       "starts_at": null,
       "expires_at": "2027-01-03T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1007,7 +1007,7 @@
       "published_at": "2026-12-23T08:01:47+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1046,7 +1046,7 @@
       "published_at": "2026-12-23T08:07:10+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1085,7 +1085,7 @@
       "published_at": "2026-12-23T09:03:43+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1124,7 +1124,7 @@
       "published_at": "2026-12-23T09:13:46+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1163,7 +1163,7 @@
       "published_at": "2026-12-23T09:20:43+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1202,7 +1202,7 @@
       "published_at": "2026-12-23T09:42:34+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1241,7 +1241,7 @@
       "published_at": "2026-12-23T14:20:40+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1280,7 +1280,7 @@
       "published_at": "2026-12-23T14:53:19+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1319,7 +1319,7 @@
       "published_at": "2026-12-23T15:49:40+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1358,7 +1358,7 @@
       "published_at": "2026-12-25T08:36:43+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1397,7 +1397,7 @@
       "published_at": "2026-12-25T08:37:00+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1436,7 +1436,7 @@
       "published_at": "2026-12-25T09:37:18+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1475,7 +1475,7 @@
       "published_at": "2026-12-25T09:37:18+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1514,7 +1514,7 @@
       "published_at": "2026-12-25T09:38:18+08:00",
       "starts_at": null,
       "expires_at": "2026-12-28T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1553,7 +1553,7 @@
       "published_at": "2026-12-25T17:02:30+08:00",
       "starts_at": null,
       "expires_at": "2026-12-29T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1592,7 +1592,7 @@
       "published_at": "2026-12-25T21:16:39+08:00",
       "starts_at": null,
       "expires_at": "2027-01-02T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:47:43+08:00",
+      "collected_at": "2026-12-26T23:56:28+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1631,7 +1631,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1669,7 +1669,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1707,7 +1707,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1745,7 +1745,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1783,7 +1783,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1821,7 +1821,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1859,7 +1859,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1897,7 +1897,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1935,7 +1935,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1973,7 +1973,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2011,7 +2011,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2049,7 +2049,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2087,7 +2087,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2125,7 +2125,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2163,7 +2163,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2201,7 +2201,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2239,7 +2239,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2277,7 +2277,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2315,7 +2315,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2353,7 +2353,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:44+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2369,6 +2369,310 @@
         {
           "name": "LootScraper（聚合线报）",
           "url": "https://appraven.net/app/21596802"
+        }
+      ]
+    },
+    {
+      "id": "c87159744559f116",
+      "title": "$19.99 | 1-Year NordVPN Internet Security Software (10 Devices, Digital) at Woot!",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20412339-19-99-1-year-nordvpn-internet-security-software-10-devices-digital-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20412339-19-99-1-year-nordvpn-internet-security-software-10-devices-digital-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$19.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 19.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-11-27T14:31:39+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20412339-19-99-1-year-nordvpn-internet-security-software-10-devices-digital-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "27ad650413a9d579",
+      "title": "BoyCat VPN Black Friday Sale 40% off",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20437467-boycat-vpn-black-friday-sale-40-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20437467-boycat-vpn-black-friday-sale-40-off?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-11-30T07:42:59+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20437467-boycat-vpn-black-friday-sale-40-off?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "923e0d2abf93102d",
+      "title": "NordVPN Standard | 1-Year = 19.99 $19.99",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$19.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 19.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-01T02:34:06+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20446947-nordvpn-standard-1-year-19-99-19-99?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "d27844b766e4dbc1",
+      "title": "27 months of VPN across multiple countries,  Ad blocker, Rotating IP, multiple devices for $54 $53.73",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20465124-27-months-of-vpn-across-multiple-countries-ad-blocker-rotating-ip-multiple-devices-for-54-53-73?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20465124-27-months-of-vpn-across-multiple-countries-ad-blocker-rotating-ip-multiple-devices-for-54-53-73?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$54（线报标价）",
+      "original_price_text": null,
+      "price_value": 54.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-03T11:37:14+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20465124-27-months-of-vpn-across-multiple-countries-ad-blocker-rotating-ip-multiple-devices-for-54-53-73?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "f232b375b0ec0ef8",
+      "title": "2-Year Black Friday ZoogVPN Subscription (24 Months) $50.99 ($2.12/mo) w/ Promo Code",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20488554-2-year-black-friday-zoogvpn-subscription-24-months-50-99-2-12-mo-w-promo-code?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20488554-2-year-black-friday-zoogvpn-subscription-24-months-50-99-2-12-mo-w-promo-code?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$50.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 50.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-07T06:29:49+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20488554-2-year-black-friday-zoogvpn-subscription-24-months-50-99-2-12-mo-w-promo-code?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "d8eeb7d8f58f9417",
+      "title": "$19.99: NordVPN Standard | 1-Year VPN & Cybersecurity Software Subscription For 10 Devices at Woot!",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20528106-19-99-nordvpn-standard-1-year-vpn-cybersecurity-software-subscription-for-10-devices-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20528106-19-99-nordvpn-standard-1-year-vpn-cybersecurity-software-subscription-for-10-devices-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$19.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 19.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-14T14:07:42+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20528106-19-99-nordvpn-standard-1-year-vpn-cybersecurity-software-subscription-for-10-devices-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "1ed7dc77e7ff0b18",
+      "title": "NordVPN Basic Subscription (10 Devices, Digital Code): 1-Year $19.99 or 2-Year $39.99 at Newegg",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20554716-nordvpn-basic-subscription-10-devices-digital-code-1-year-19-99-or-2-year-39-99-at-newegg?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20554716-nordvpn-basic-subscription-10-devices-digital-code-1-year-19-99-or-2-year-39-99-at-newegg?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$19.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 19.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-18T22:57:31+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20554716-nordvpn-basic-subscription-10-devices-digital-code-1-year-19-99-or-2-year-39-99-at-newegg?utm_source=rss&utm_content=def&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "62e3da10839622c9",
+      "title": "$19.99: 1-Yr NordVPN Cybersecurity Software Subscription (10-Devices/Digital Code) at Woot!",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "Slickdeals VPN（海外线报）",
+      "source_url": "https://slickdeals.net/f/20558790-19-99-1-yr-nordvpn-cybersecurity-software-subscription-10-devices-digital-code-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20558790-19-99-1-yr-nordvpn-cybersecurity-software-subscription-10-devices-digital-code-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$19.99（线报标价）",
+      "original_price_text": null,
+      "price_value": 19.99,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面；VPN 订阅注意首期价与续费价区别",
+      "verification": "unverified",
+      "verification_note": "待核实：Slickdeals 海外线报，标价多为首期优惠价，续费价、地区限制与退款政策下单前在商家官方页面核对。",
+      "published_at": "2026-12-19T14:15:32+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:39+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals VPN"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals VPN（海外线报）",
+          "url": "https://slickdeals.net/f/20558790-19-99-1-yr-nordvpn-cybersecurity-software-subscription-10-devices-digital-code-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2"
         }
       ]
     },
@@ -2391,7 +2695,7 @@
       "published_at": "2026-12-26T16:05:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2429,7 +2733,7 @@
       "published_at": "2026-12-26T16:07:26+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2467,7 +2771,7 @@
       "published_at": "2026-12-26T16:27:08+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2505,7 +2809,7 @@
       "published_at": "2026-12-26T16:50:04+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2543,7 +2847,7 @@
       "published_at": "2026-12-26T16:52:52+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2581,7 +2885,7 @@
       "published_at": "2026-12-26T16:54:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2619,7 +2923,7 @@
       "published_at": "2026-12-26T17:06:43+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2657,7 +2961,7 @@
       "published_at": "2026-12-26T17:07:43+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2695,7 +2999,7 @@
       "published_at": "2026-12-26T17:15:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2733,7 +3037,7 @@
       "published_at": "2026-12-26T17:28:55+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2771,7 +3075,7 @@
       "published_at": "2026-12-26T17:52:57+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2809,7 +3113,7 @@
       "published_at": "2026-12-26T18:28:08+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2847,7 +3151,7 @@
       "published_at": "2026-12-26T18:58:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2885,7 +3189,7 @@
       "published_at": "2026-12-26T20:31:56+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2923,7 +3227,7 @@
       "published_at": "2026-12-26T20:35:45+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2961,7 +3265,7 @@
       "published_at": "2026-12-26T21:09:06+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2999,7 +3303,7 @@
       "published_at": "2026-12-26T21:13:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3037,7 +3341,7 @@
       "published_at": "2026-12-26T21:42:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3075,7 +3379,7 @@
       "published_at": "2026-12-26T22:13:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3113,7 +3417,7 @@
       "published_at": "2026-12-26T22:22:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3151,7 +3455,7 @@
       "published_at": "2026-12-26T22:41:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3189,7 +3493,7 @@
       "published_at": "2026-12-26T22:46:37+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3227,7 +3531,7 @@
       "published_at": "2026-12-26T22:47:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3265,7 +3569,7 @@
       "published_at": "2026-12-26T23:03:03+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3303,7 +3607,7 @@
       "published_at": "2026-12-26T23:03:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:29+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3341,7 +3645,7 @@
       "published_at": "2026-11-24T15:30:05+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3379,7 +3683,7 @@
       "published_at": "2026-11-24T16:35:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3417,7 +3721,7 @@
       "published_at": "2026-11-25T13:44:59+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3455,7 +3759,7 @@
       "published_at": "2026-11-25T17:08:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3493,7 +3797,7 @@
       "published_at": "2026-11-27T05:17:48+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3531,7 +3835,7 @@
       "published_at": "2026-11-28T04:10:22+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3569,7 +3873,7 @@
       "published_at": "2026-11-29T02:02:53+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3607,7 +3911,7 @@
       "published_at": "2026-11-30T00:34:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3645,7 +3949,7 @@
       "published_at": "2026-12-03T18:08:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3683,7 +3987,7 @@
       "published_at": "2026-12-05T10:36:08+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3721,7 +4025,7 @@
       "published_at": "2026-12-06T22:06:11+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3759,7 +4063,7 @@
       "published_at": "2026-12-09T23:53:01+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3797,7 +4101,7 @@
       "published_at": "2026-12-13T02:01:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3835,7 +4139,7 @@
       "published_at": "2026-12-13T03:05:24+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3873,7 +4177,7 @@
       "published_at": "2026-12-13T22:27:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3911,7 +4215,7 @@
       "published_at": "2026-12-15T02:03:38+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3949,7 +4253,7 @@
       "published_at": "2026-12-20T15:58:54+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3987,7 +4291,7 @@
       "published_at": "2026-12-24T01:33:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4025,7 +4329,7 @@
       "published_at": "2026-12-24T23:04:18+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4063,7 +4367,7 @@
       "published_at": "2026-12-25T11:30:58+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4101,7 +4405,7 @@
       "published_at": "2026-12-26T11:26:25+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4139,7 +4443,7 @@
       "published_at": "2026-12-26T15:26:01+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:49+08:00",
+      "collected_at": "2026-12-26T23:56:33+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4177,7 +4481,7 @@
       "published_at": "2026-12-26T21:54:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4215,7 +4519,7 @@
       "published_at": "2026-12-26T22:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4253,7 +4557,7 @@
       "published_at": "2026-12-26T22:05:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4291,7 +4595,7 @@
       "published_at": "2026-12-26T22:10:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4329,7 +4633,7 @@
       "published_at": "2026-12-26T22:15:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4367,7 +4671,7 @@
       "published_at": "2026-12-26T22:20:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4405,7 +4709,7 @@
       "published_at": "2026-12-26T22:25:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4443,7 +4747,7 @@
       "published_at": "2026-12-26T22:30:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4481,7 +4785,7 @@
       "published_at": "2026-12-26T22:35:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4519,7 +4823,7 @@
       "published_at": "2026-12-26T22:40:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4557,7 +4861,7 @@
       "published_at": "2026-12-26T22:45:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4595,7 +4899,7 @@
       "published_at": "2026-12-26T22:50:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4633,7 +4937,7 @@
       "published_at": "2026-12-26T22:55:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4671,7 +4975,7 @@
       "published_at": "2026-12-26T23:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4709,7 +5013,7 @@
       "published_at": "2026-12-26T23:05:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:45+08:00",
+      "collected_at": "2026-12-26T23:56:30+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4747,7 +5051,7 @@
       "published_at": "2026-12-24T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:52+08:00",
+      "collected_at": "2026-12-26T23:56:35+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4785,7 +5089,7 @@
       "published_at": "2026-12-25T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:52+08:00",
+      "collected_at": "2026-12-26T23:56:35+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4823,7 +5127,7 @@
       "published_at": "2026-12-26T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:52+08:00",
+      "collected_at": "2026-12-26T23:56:35+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4861,7 +5165,7 @@
       "published_at": "2026-11-21T00:31:14+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4899,7 +5203,7 @@
       "published_at": "2026-11-27T10:53:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4937,7 +5241,7 @@
       "published_at": "2026-12-03T01:21:24+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4975,7 +5279,7 @@
       "published_at": "2026-12-07T14:28:44+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4991,6 +5295,44 @@
         {
           "name": "V2EX 优惠信息（社区线报）",
           "url": "https://www.v2ex.com/t/1262766"
+        }
+      ]
+    },
+    {
+      "id": "3bd9bd4acb3f12c0",
+      "title": "AdGuard VPN + Ad Blocker Multi-Device Plan Security Suite (5 Devices) for $59",
+      "category": "vpn",
+      "obtain": "paid",
+      "source": "StackSocial（海外线报）",
+      "source_url": "https://www.stacksocial.com/sales/adguard-vpn-ad-blocker-multi-device-plan-security-suite-5-devices?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=www",
+      "url": "https://www.stacksocial.com/sales/adguard-vpn-ad-blocker-multi-device-plan-security-suite-5-devices?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=www",
+      "image": "https://cdnp1.stackassets.com/c8d17c6c25d9f3db4af8c47a61860b8b23e3b76c/store/70ec8193518ac799761aac484be842ad8325c492be955bcc49f38024c494/product_227351_product_shots1.jpg",
+      "price_text": "$59（线报标价）",
+      "original_price_text": null,
+      "price_value": 59.0,
+      "currency": "USD",
+      "baseline": "待核实：StackSocial 标价，未核对原价与授权期限",
+      "verification": "unverified",
+      "verification_note": "待核实：StackSocial 终身/长期授权类 VPN 优惠，授权期限、设备数与商家存续风险下单前核对。",
+      "published_at": "2026-12-07T16:00:00+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:42+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 45,
+      "tags": [
+        "StackSocial"
+      ],
+      "sources": [
+        {
+          "name": "StackSocial（海外线报）",
+          "url": "https://www.stacksocial.com/sales/adguard-vpn-ad-blocker-multi-device-plan-security-suite-5-devices?aid=&utm_campaign=feed&utm_medium=RSS&utm_source=www"
         }
       ]
     },
@@ -5013,7 +5355,7 @@
       "published_at": "2026-12-09T19:35:21+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5051,7 +5393,7 @@
       "published_at": "2026-12-10T00:29:46+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5089,7 +5431,7 @@
       "published_at": "2026-12-10T09:43:42+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5127,7 +5469,7 @@
       "published_at": "2026-12-10T10:14:42+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5165,7 +5507,7 @@
       "published_at": "2026-12-10T12:15:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5203,7 +5545,7 @@
       "published_at": "2026-12-22T11:56:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5241,7 +5583,7 @@
       "published_at": "2026-12-25T16:00:06+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5279,7 +5621,7 @@
       "published_at": "2026-12-25T16:00:20+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5301,7 +5643,7 @@
     {
       "id": "8c4ce4ecc7f18b1e",
       "title": "SurfShark VPN Starter Plan Deal (76% discount)",
-      "category": "ai",
+      "category": "vpn",
       "obtain": "paid",
       "source": "SharewareOnSale（线报）",
       "source_url": "https://sharewareonsale.com/s/surfshark-vpn-2-yr-subscription-76-discount",
@@ -5317,7 +5659,7 @@
       "published_at": "2026-12-25T16:00:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5355,7 +5697,7 @@
       "published_at": "2026-12-25T16:00:53+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5377,7 +5719,7 @@
     {
       "id": "bed632c9da1d2c0b",
       "title": "RealVPN lifetime subscription (83% discount)",
-      "category": "software",
+      "category": "vpn",
       "obtain": "free",
       "source": "SharewareOnSale（线报）",
       "source_url": "https://sharewareonsale.com/s/realvpn-lifetime-subscription-92-discount",
@@ -5393,7 +5735,7 @@
       "published_at": "2026-12-25T16:01:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5431,7 +5773,7 @@
       "published_at": "2026-12-26T16:00:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5473,7 +5815,7 @@
       "published_at": "2026-12-26T16:00:22+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5511,7 +5853,7 @@
       "published_at": "2026-12-26T16:00:28+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5549,7 +5891,7 @@
       "published_at": "2026-12-26T16:00:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:55+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5565,158 +5907,6 @@
         {
           "name": "SharewareOnSale（线报）",
           "url": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-3-yr-subscription-53-discount"
-        }
-      ]
-    },
-    {
-      "id": "4db8c1984aea68e5",
-      "title": "discord nitro会员，三个月",
-      "category": "software",
-      "obtain": "conditional",
-      "source": "其乐 Keylol（社区线报）",
-      "source_url": "https://keylol.com/t1059164-1-1",
-      "url": "https://keylol.com/t1059164-1-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T18:13:31+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:57+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 45,
-      "tags": [
-        "其乐 Keylol"
-      ],
-      "sources": [
-        {
-          "name": "其乐 Keylol（社区线报）",
-          "url": "https://keylol.com/t1059164-1-1"
-        }
-      ]
-    },
-    {
-      "id": "0be2d388286c42ef",
-      "title": "【极限竞速】回帖抽奖活动奖品已发出",
-      "category": "game",
-      "obtain": "lottery",
-      "source": "其乐 Keylol（社区线报）",
-      "source_url": "https://keylol.com/t1059166-1-1",
-      "url": "https://keylol.com/t1059166-1-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T18:44:50+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:57+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 45,
-      "tags": [
-        "其乐 Keylol"
-      ],
-      "sources": [
-        {
-          "name": "其乐 Keylol（社区线报）",
-          "url": "https://keylol.com/t1059166-1-1"
-        }
-      ]
-    },
-    {
-      "id": "8020bfc1a0158b43",
-      "title": "黑胶会员128随机天数 超清母带7天*2 沉浸环绕7天*2",
-      "category": "software",
-      "obtain": "conditional",
-      "source": "其乐 Keylol（社区线报）",
-      "source_url": "https://keylol.com/t1059176-1-1",
-      "url": "https://keylol.com/t1059176-1-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T19:43:17+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:57+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 45,
-      "tags": [
-        "其乐 Keylol"
-      ],
-      "sources": [
-        {
-          "name": "其乐 Keylol（社区线报）",
-          "url": "https://keylol.com/t1059176-1-1"
-        }
-      ]
-    },
-    {
-      "id": "47b734bfe4ff29bc",
-      "title": "《雀魂》2026.12.26 四象战冬季赛 半决赛 礼品码",
-      "category": "game",
-      "obtain": "conditional",
-      "source": "其乐 Keylol（社区线报）",
-      "source_url": "https://keylol.com/t1059178-1-1",
-      "url": "https://keylol.com/t1059178-1-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T20:26:27+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:47:57+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 45,
-      "tags": [
-        "其乐 Keylol"
-      ],
-      "sources": [
-        {
-          "name": "其乐 Keylol（社区线报）",
-          "url": "https://keylol.com/t1059178-1-1"
         }
       ]
     },
@@ -5739,7 +5929,7 @@
       "published_at": "2026-12-25T17:51:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:51+08:00",
+      "collected_at": "2026-12-26T23:56:34+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5777,7 +5967,7 @@
       "published_at": "2026-11-20T01:48:20+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5815,7 +6005,7 @@
       "published_at": "2026-11-22T22:52:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5853,7 +6043,7 @@
       "published_at": "2026-11-26T01:23:39+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5891,7 +6081,7 @@
       "published_at": "2026-11-30T13:40:15+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5929,7 +6119,7 @@
       "published_at": "2026-12-04T06:32:54+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5967,7 +6157,7 @@
       "published_at": "2026-12-13T21:53:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6005,7 +6195,7 @@
       "published_at": "2026-12-22T22:23:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6043,7 +6233,7 @@
       "published_at": "2026-12-23T18:11:26+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6081,7 +6271,7 @@
       "published_at": "2026-12-26T01:16:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6119,7 +6309,7 @@
       "published_at": "2026-12-26T03:00:04+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:56+08:00",
+      "collected_at": "2026-12-26T23:56:37+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6135,6 +6325,120 @@
         {
           "name": "LowEndTalk（线报）",
           "url": "https://lowendtalk.com/discussion/225544/skrime-25-off-amd-ryzen-5950x-9950x-kvm-vps-from-5-24-mo-eygelshoven-nl"
+        }
+      ]
+    },
+    {
+      "id": "91853fe519835eff",
+      "title": "做了一个有趣的玩意，把市面上的小🐔交易汇总到了一起",
+      "category": "software",
+      "obtain": "conditional",
+      "source": "NodeSeek（社区线报）",
+      "source_url": "https://www.nodeseek.com/post-1159538-1",
+      "url": "https://www.nodeseek.com/post-1159538-1",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：线报源，未核对商家或官方页面",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:41:15+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:31+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 40,
+      "tags": [
+        "NodeSeek"
+      ],
+      "sources": [
+        {
+          "name": "NodeSeek（社区线报）",
+          "url": "https://www.nodeseek.com/post-1159538-1"
+        }
+      ]
+    },
+    {
+      "id": "aa68dd3c97a11dc6",
+      "title": "拼了这么多google车，第一次遇到，拼车到了最后一天，号被别人拿去跑台子了，神了",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "NodeSeek（社区线报）",
+      "source_url": "https://www.nodeseek.com/post-1159539-1",
+      "url": "https://www.nodeseek.com/post-1159539-1",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：线报源，未核对商家或官方页面",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:44:20+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:31+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 40,
+      "tags": [
+        "NodeSeek"
+      ],
+      "sources": [
+        {
+          "name": "NodeSeek（社区线报）",
+          "url": "https://www.nodeseek.com/post-1159539-1"
+        }
+      ]
+    },
+    {
+      "id": "c18e1a7af74f76a2",
+      "title": "NS抽奖TG提醒",
+      "category": "software",
+      "obtain": "lottery",
+      "source": "NodeSeek（社区线报）",
+      "source_url": "https://www.nodeseek.com/post-1159549-1",
+      "url": "https://www.nodeseek.com/post-1159549-1",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：线报源，未核对商家或官方页面",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:50:28+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-26T23:56:31+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 40,
+      "tags": [
+        "NodeSeek"
+      ],
+      "sources": [
+        {
+          "name": "NodeSeek（社区线报）",
+          "url": "https://www.nodeseek.com/post-1159549-1"
         }
       ]
     },
@@ -6157,7 +6461,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6195,7 +6499,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6215,13 +6519,13 @@
       ]
     },
     {
-      "id": "22d117f31247d989",
+      "id": "da95878fc24cfc71",
       "title": "0.006 一张的 gpt-image 生图大家需要吗",
       "category": "ai",
       "obtain": "conditional",
       "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267861#reply9",
-      "url": "https://www.v2ex.com/t/1267861#reply9",
+      "source_url": "https://www.v2ex.com/t/1267861#reply10",
+      "url": "https://www.v2ex.com/t/1267861#reply10",
       "image": null,
       "price_text": "见原文",
       "original_price_text": null,
@@ -6233,7 +6537,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6248,7 +6552,7 @@
       "sources": [
         {
           "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267861#reply9"
+          "url": "https://www.v2ex.com/t/1267861#reply10"
         }
       ]
     },
@@ -6271,7 +6575,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6309,7 +6613,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6347,7 +6651,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6385,7 +6689,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6423,7 +6727,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6461,7 +6765,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6499,7 +6803,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6537,7 +6841,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6575,7 +6879,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6613,7 +6917,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6651,7 +6955,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6689,7 +6993,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:47:46+08:00",
+      "collected_at": "2026-12-26T23:56:31+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6850,6 +7154,66 @@
       "title": "Steam · 特惠专区",
       "url": "https://store.steampowered.com/specials",
       "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-proton-vpn",
+      "note": "官方免费版入口：免费层有服务器与功能限制，额度和限制以官方页面为准。注册时只在 protonvpn.com 官方域名操作，谨防仿冒站。",
+      "obtain": "free",
+      "source": "Proton VPN（官方入口）",
+      "title": "Proton VPN · 官方免费版",
+      "url": "https://protonvpn.com/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-windscribe",
+      "note": "官方有免费层（流量额度以官方页面为准，注册邮箱等条件见原文）。付费前先核对续费价，不要只看首期价。",
+      "obtain": "conditional",
+      "source": "Windscribe（官方入口）",
+      "title": "Windscribe · 免费层 / 升级页",
+      "url": "https://windscribe.com/upgrade",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-privado-vpn",
+      "note": "官方免费版入口：免费层流量与服务器限制以官方页面为准。",
+      "obtain": "free",
+      "source": "PrivadoVPN（官方入口）",
+      "title": "PrivadoVPN · 官方免费版",
+      "url": "https://privadovpn.com/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-hide-me",
+      "note": "官方免费版入口：免费层流量与服务器限制以官方页面为准。",
+      "obtain": "free",
+      "source": "hide.me（官方入口）",
+      "title": "hide.me · 官方免费版",
+      "url": "https://hide.me/en/free-vpn",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-mullvad",
+      "note": "官方定价页：无免费层，价格与退款政策以官方页面为准。线报里的 Mullvad 折扣多为第三方转售，核对来源再付款。",
+      "obtain": "paid",
+      "source": "Mullvad（官方入口）",
+      "title": "Mullvad · 官方定价",
+      "url": "https://mullvad.net/en/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "vpn",
+      "id": "entry-ivpn",
+      "note": "官方定价页：套餐与试用/退款政策以官方页面为准，不轻信第三方优惠码站。",
+      "obtain": "paid",
+      "source": "IVPN（官方入口）",
+      "title": "IVPN · 官方定价",
+      "url": "https://www.ivpn.net/en/pricing/",
+      "verification": "verified"
     }
   ],
   "sources": [
@@ -6861,8 +7225,8 @@
       "ok": true,
       "blocked": false,
       "count": 3,
-      "last_attempt_at": "2026-12-26T23:47:39+08:00",
-      "last_success_at": "2026-12-26T23:47:40+08:00",
+      "last_attempt_at": "2026-12-26T23:56:25+08:00",
+      "last_success_at": "2026-12-26T23:56:26+08:00",
       "message": "抓取成功 3 条"
     },
     {
@@ -6873,8 +7237,8 @@
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:47:40+08:00",
-      "last_success_at": "2026-12-26T23:47:41+08:00",
+      "last_attempt_at": "2026-12-26T23:56:26+08:00",
+      "last_success_at": "2026-12-26T23:56:26+08:00",
       "message": "抓取成功 10 条"
     },
     {
@@ -6885,8 +7249,8 @@
       "ok": true,
       "blocked": false,
       "count": 6,
-      "last_attempt_at": "2026-12-26T23:47:41+08:00",
-      "last_success_at": "2026-12-26T23:47:41+08:00",
+      "last_attempt_at": "2026-12-26T23:56:26+08:00",
+      "last_success_at": "2026-12-26T23:56:27+08:00",
       "message": "抓取成功 6 条"
     },
     {
@@ -6897,8 +7261,8 @@
       "ok": true,
       "blocked": false,
       "count": 25,
-      "last_attempt_at": "2026-12-26T23:47:41+08:00",
-      "last_success_at": "2026-12-26T23:47:43+08:00",
+      "last_attempt_at": "2026-12-26T23:56:27+08:00",
+      "last_success_at": "2026-12-26T23:56:28+08:00",
       "message": "抓取成功 25 条"
     },
     {
@@ -6909,8 +7273,8 @@
       "ok": true,
       "blocked": false,
       "count": 20,
-      "last_attempt_at": "2026-12-26T23:47:43+08:00",
-      "last_success_at": "2026-12-26T23:47:44+08:00",
+      "last_attempt_at": "2026-12-26T23:56:28+08:00",
+      "last_success_at": "2026-12-26T23:56:29+08:00",
       "message": "抓取成功 20 条"
     },
     {
@@ -6921,8 +7285,8 @@
       "ok": true,
       "blocked": false,
       "count": 25,
-      "last_attempt_at": "2026-12-26T23:47:44+08:00",
-      "last_success_at": "2026-12-26T23:47:45+08:00",
+      "last_attempt_at": "2026-12-26T23:56:29+08:00",
+      "last_success_at": "2026-12-26T23:56:29+08:00",
       "message": "抓取成功 25 条"
     },
     {
@@ -6933,8 +7297,8 @@
       "ok": true,
       "blocked": false,
       "count": 15,
-      "last_attempt_at": "2026-12-26T23:47:45+08:00",
-      "last_success_at": "2026-12-26T23:47:45+08:00",
+      "last_attempt_at": "2026-12-26T23:56:29+08:00",
+      "last_success_at": "2026-12-26T23:56:30+08:00",
       "message": "抓取成功 15 条"
     },
     {
@@ -6945,8 +7309,8 @@
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:47:45+08:00",
-      "last_success_at": "2026-12-26T23:47:46+08:00",
+      "last_attempt_at": "2026-12-26T23:56:30+08:00",
+      "last_success_at": "2026-12-26T23:56:31+08:00",
       "message": "抓取成功 10 条"
     },
     {
@@ -6957,8 +7321,8 @@
       "ok": true,
       "blocked": false,
       "count": 15,
-      "last_attempt_at": "2026-12-26T23:47:46+08:00",
-      "last_success_at": "2026-12-26T23:47:46+08:00",
+      "last_attempt_at": "2026-12-26T23:56:31+08:00",
+      "last_success_at": "2026-12-26T23:56:31+08:00",
       "message": "抓取成功 15 条"
     },
     {
@@ -6966,12 +7330,12 @@
       "name": "NodeSeek（社区线报）",
       "url": "https://www.nodeseek.com/",
       "cadence": "RSS，一天一到两次",
-      "ok": false,
-      "blocked": true,
-      "count": 0,
-      "last_attempt_at": "2026-12-26T23:47:46+08:00",
-      "last_success_at": null,
-      "message": "抓取失败：HTTP 403（疑似被拦/限流），本轮无数据不等于无好价"
+      "ok": true,
+      "blocked": false,
+      "count": 3,
+      "last_attempt_at": "2026-12-26T23:56:31+08:00",
+      "last_success_at": "2026-12-26T23:56:31+08:00",
+      "message": "抓取成功 3 条"
     },
     {
       "id": "linuxdo",
@@ -6981,7 +7345,7 @@
       "ok": false,
       "blocked": true,
       "count": 0,
-      "last_attempt_at": "2026-12-26T23:47:47+08:00",
+      "last_attempt_at": "2026-12-26T23:56:31+08:00",
       "last_success_at": null,
       "message": "抓取失败：HTTP 401（疑似被拦/限流），本轮无数据不等于无好价"
     },
@@ -6993,8 +7357,8 @@
       "ok": true,
       "blocked": false,
       "count": 20,
-      "last_attempt_at": "2026-12-26T23:47:47+08:00",
-      "last_success_at": "2026-12-26T23:47:49+08:00",
+      "last_attempt_at": "2026-12-26T23:56:32+08:00",
+      "last_success_at": "2026-12-26T23:56:33+08:00",
       "message": "抓取成功 20 条"
     },
     {
@@ -7005,8 +7369,8 @@
       "ok": true,
       "blocked": false,
       "count": 2,
-      "last_attempt_at": "2026-12-26T23:47:49+08:00",
-      "last_success_at": "2026-12-26T23:47:49+08:00",
+      "last_attempt_at": "2026-12-26T23:56:33+08:00",
+      "last_success_at": "2026-12-26T23:56:33+08:00",
       "message": "抓取成功 2 条"
     },
     {
@@ -7017,8 +7381,8 @@
       "ok": true,
       "blocked": false,
       "count": 1,
-      "last_attempt_at": "2026-12-26T23:47:49+08:00",
-      "last_success_at": "2026-12-26T23:47:51+08:00",
+      "last_attempt_at": "2026-12-26T23:56:33+08:00",
+      "last_success_at": "2026-12-26T23:56:34+08:00",
       "message": "抓取成功 1 条"
     },
     {
@@ -7029,8 +7393,8 @@
       "ok": true,
       "blocked": false,
       "count": 3,
-      "last_attempt_at": "2026-12-26T23:47:51+08:00",
-      "last_success_at": "2026-12-26T23:47:52+08:00",
+      "last_attempt_at": "2026-12-26T23:56:34+08:00",
+      "last_success_at": "2026-12-26T23:56:35+08:00",
       "message": "抓取成功 3 条"
     },
     {
@@ -7041,8 +7405,8 @@
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:47:52+08:00",
-      "last_success_at": "2026-12-26T23:47:55+08:00",
+      "last_attempt_at": "2026-12-26T23:56:35+08:00",
+      "last_success_at": "2026-12-26T23:56:37+08:00",
       "message": "抓取成功 10 条"
     },
     {
@@ -7053,8 +7417,8 @@
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:47:55+08:00",
-      "last_success_at": "2026-12-26T23:47:56+08:00",
+      "last_attempt_at": "2026-12-26T23:56:37+08:00",
+      "last_success_at": "2026-12-26T23:56:37+08:00",
       "message": "抓取成功 10 条"
     },
     {
@@ -7064,14 +7428,62 @@
       "cadence": "RSS，一天一到两次",
       "ok": true,
       "blocked": false,
-      "count": 4,
-      "last_attempt_at": "2026-12-26T23:47:56+08:00",
-      "last_success_at": "2026-12-26T23:47:57+08:00",
-      "message": "抓取成功 4 条"
+      "count": 0,
+      "last_attempt_at": "2026-12-26T23:56:37+08:00",
+      "last_success_at": "2026-12-26T23:56:38+08:00",
+      "message": "抓取成功 0 条"
+    },
+    {
+      "id": "slickdeals-vpn",
+      "name": "Slickdeals VPN 好价（线报 RSS）",
+      "url": "https://slickdeals.net/",
+      "cadence": "RSS，约每 6 小时刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 8,
+      "last_attempt_at": "2026-12-26T23:56:38+08:00",
+      "last_success_at": "2026-12-26T23:56:39+08:00",
+      "message": "抓取成功 8 条"
+    },
+    {
+      "id": "stacksocial-vpn",
+      "name": "StackSocial VPN 优惠（线报 RSS）",
+      "url": "https://www.stacksocial.com/",
+      "cadence": "RSS，一天一到两次",
+      "ok": true,
+      "blocked": false,
+      "count": 1,
+      "last_attempt_at": "2026-12-26T23:56:39+08:00",
+      "last_success_at": "2026-12-26T23:56:42+08:00",
+      "message": "抓取成功 1 条"
+    },
+    {
+      "id": "lowendbox-vpn",
+      "name": "LowEndBox VPN/VPS 优惠（线报 RSS）",
+      "url": "https://lowendbox.com/",
+      "cadence": "RSS，一天一到两次",
+      "ok": true,
+      "blocked": false,
+      "count": 0,
+      "last_attempt_at": "2026-12-26T23:56:42+08:00",
+      "last_success_at": "2026-12-26T23:56:43+08:00",
+      "message": "抓取成功 0 条"
+    },
+    {
+      "id": "reddit-vpndeals",
+      "name": "Reddit r/VPNDeals（社区线报）",
+      "url": "https://www.reddit.com/r/VPNDeals/",
+      "cadence": "RSS，一天一到两次",
+      "ok": false,
+      "blocked": false,
+      "count": 0,
+      "last_attempt_at": "2026-12-26T23:56:43+08:00",
+      "last_success_at": null,
+      "message": "抓取失败：HTTP 404（接口异常），本轮无数据不等于无好价"
     }
   ],
   "stats": {
-    "total": 175,
+    "total": 183,
     "expired_dropped": 1,
     "picks": 0
   }
