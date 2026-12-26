@@ -283,7 +283,51 @@ function render() {
   renderOverview(); renderPicks(); renderTabs(); renderContent(); renderSources();
 }
 
+/* 横向拖拽滚动：鼠标拖拽 + 滚轮横滚；触摸走原生滑动。
+   拖动超过阈值后松手，吞掉随之而来的 click，避免误点页签。 */
+function makeDraggable(el) {
+  if (!el) return;
+  let down = false, startX = 0, startScroll = 0, dragged = false;
+  el.addEventListener("pointerdown", e => {
+    if (e.pointerType === "touch" || e.button !== 0) return;
+    down = true; dragged = false;
+    startX = e.clientX; startScroll = el.scrollLeft;
+  });
+  el.addEventListener("pointermove", e => {
+    if (!down) return;
+    const dx = e.clientX - startX;
+    if (!dragged && Math.abs(dx) > 5) {
+      dragged = true;
+      el.classList.add("dragging");
+      try { el.setPointerCapture(e.pointerId); } catch {}
+    }
+    if (dragged) el.scrollLeft = startScroll - dx;
+  });
+  const end = () => {
+    if (!down) return;
+    down = false;
+    el.classList.remove("dragging");
+    // dragged 保持到 click 事件处理完再清，见下方捕获阶段监听
+    setTimeout(() => { dragged = false; }, 0);
+  };
+  el.addEventListener("pointerup", end);
+  el.addEventListener("pointercancel", end);
+  el.addEventListener("click", e => {
+    if (dragged) { e.preventDefault(); e.stopPropagation(); dragged = false; }
+  }, true);
+  el.addEventListener("wheel", e => {
+    if (el.scrollWidth <= el.clientWidth) return;
+    const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
+    if (!delta) return;
+    const before = el.scrollLeft;
+    el.scrollLeft += delta;
+    if (el.scrollLeft !== before) e.preventDefault();
+  }, { passive: false });
+  el.addEventListener("dragstart", e => e.preventDefault());
+}
+
 function bind() {
+  makeDraggable(document.getElementById("tabs"));
   document.getElementById("tabs").addEventListener("click", e => {
     const btn = e.target.closest("[data-tab]");
     if (!btn) return;
