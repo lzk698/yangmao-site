@@ -199,6 +199,96 @@
       "title": "IVPN · 官方定价",
       "url": "https://www.ivpn.net/en/pricing/",
       "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-codex-pricing",
+      "note": "官方定价页：各套餐价格、Codex 用量限额（5 小时窗口/每周限额等）以官方页面为准，价格和限额经常调整，下单前以页面实时信息核对。",
+      "obtain": "paid",
+      "source": "OpenAI（官方入口）",
+      "title": "Codex / ChatGPT · 官方定价与限额",
+      "url": "https://developers.openai.com/codex/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-openai-api-pricing",
+      "note": "官方 API 定价页：模型单价、批量/缓存折扣以官方为准。免费额度活动以官方公告为准，不轻信第三方代充。",
+      "obtain": "paid",
+      "source": "OpenAI（官方入口）",
+      "title": "OpenAI API · 官方定价",
+      "url": "https://openai.com/api/pricing/",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-codex-usage",
+      "note": "官方用量页（需登录自己的 ChatGPT 账号）：查看自己的剩余额度和重置时间。重置规则以官方定价/帮助页为准，本站不提供个人倒计时，也不要把账号借给第三方查额度。",
+      "obtain": "conditional",
+      "source": "OpenAI（官方入口）",
+      "title": "Codex · 限额与额度重置（登录查看）",
+      "url": "https://chatgpt.com/codex/settings/usage",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-pricing",
+      "note": "官方订阅页：Google AI Plus/Pro/Ultra 价格与权益以官方为准，不同地区价格不同；学生优惠等活动以官方公告为准。",
+      "obtain": "paid",
+      "source": "Google（官方入口）",
+      "title": "Google AI / Gemini · 官方订阅定价",
+      "url": "https://gemini.google/subscriptions/",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-api-pricing",
+      "note": "官方 API 定价页：免费层与付费层单价、限速以官方为准。",
+      "obtain": "paid",
+      "source": "Google（官方入口）",
+      "title": "Gemini API · 官方定价",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-limits",
+      "note": "官方限额说明：各套餐用量限额与刷新/重置规则以官方页面为准；自己的剩余额度与重置时间在 Gemini 设置的用量页查看，本站不伪造倒计时。",
+      "obtain": "conditional",
+      "source": "Google（官方入口）",
+      "title": "Gemini · 官方限额与重置说明",
+      "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-pricing",
+      "note": "官方定价页：Free/Pro/Max 等套餐价格与权益以官方为准，谨防仿冒站和第三方代充。",
+      "obtain": "paid",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude · 官方定价",
+      "url": "https://claude.com/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-api-pricing",
+      "note": "官方 API 定价文档：模型单价、批量/缓存折扣以官方为准。",
+      "obtain": "paid",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude API · 官方定价",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-limits",
+      "note": "官方限额说明：5 小时会话限额、每周限额与重置规则以官方页面为准；自己的下次重置时间在 Claude 设置的用量页查看，本站不伪造倒计时。",
+      "obtain": "conditional",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude · 官方限额与重置说明",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+      "verification": "verified"
     }
   ],
   "rss_feeds": [
