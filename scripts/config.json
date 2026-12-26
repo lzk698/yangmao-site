@@ -1,1 +1,155 @@
-{"entry_cards":[{"category":"shopping","id":"entry-smzdm","note":"购物好价主力源，无可靠公开接口，本站不抓取其内容。点开看全部好价，用精选值/不值票数作质量旁证，下单前到商家页核价核库存。","obtain":"paid","source":"什么值得买（来源入口）","title":"什么值得买 · 全部好价","url":"https://faxian.smzdm.com/","verification":"unverified"},{"category":"shopping","id":"entry-manmanbuy","note":"判断是不是历史低价先来这里查价格曲线。说不出比较基准的便宜不算好价。","obtain":"paid","source":"慢慢买（来源入口）","title":"慢慢买 · 历史价格核对","url":"https://www.manmanbuy.com/","verification":"unverified"},{"category":"ai","id":"entry-linuxdo","note":"AI 免费额度、API 试用、学生优惠线报集中地，部分内容需要登录，本站不带 cookie 抓取。领取前核对官方活动页的额度和有效期。","obtain":"conditional","source":"LINUX DO（来源入口）","title":"LINUX DO · 福利羊毛板块","url":"https://linux.do/","verification":"unverified"},{"category":"ai","id":"entry-v2ex-ai","note":"本站已自动抓取该节点线报并标待核实。行动前读原文回复，确认没有已失效。","obtain":"conditional","source":"V2EX（来源入口）","title":"V2EX · 优惠信息节点","url":"https://www.v2ex.com/go/deals","verification":"unverified"},{"category":"bank","id":"entry-iqnew","note":"银行立减金、话费充值、红包抽奖线报源，无可靠公开接口，本站不抓取其内容。领取前到银行或运营商官方页面核对门槛和有效期。","obtain":"conditional","source":"爱Q生活网（来源入口）","title":"爱Q生活网 · 银行立减金 / 话费红包","url":"https://www.iqnew.com/","verification":"unverified"},{"category":"game","id":"entry-epic","note":"本站自动抓取官方接口并标已核实。限免期内领取入库后永久保留。","obtain":"free","source":"Epic Games Store（官方入口）","title":"Epic Games Store · 每周免费游戏","url":"https://store.epicgames.com/zh-CN/free-games","verification":"verified"},{"category":"game","id":"entry-gamerpower","note":"本站自动抓取其公开接口，条目标待核实，领取前到目标商店官方页面确认。","obtain":"free","source":"GamerPower（来源入口）","title":"GamerPower · 免费游戏聚合","url":"https://www.gamerpower.com/","verification":"unverified"},{"category":"software","id":"entry-software","note":"软件会员羊毛先走正规路径：商家官方活动页、首单或会员价、学生优惠、银行支付立减。要求填个人信息才解锁的优惠码直接当风险处理。","obtain":"trial","source":"官方优惠路径（入口说明）","title":"软件会员 · 先查官方学生/首单优惠","url":"https://www.v2ex.com/go/deals","verification":"unverified"}],"rss_feeds":[{"category":"shopping","enabled":false,"id":"example-rss","limit":20,"name":"示例 RSS（默认关闭，改成你的源后把 enabled 设为 true）","obtain":"conditional","url":"https://example.com/feed.xml"}]}
+{
+  "entry_cards": [
+    {
+      "category": "shopping",
+      "id": "entry-smzdm",
+      "note": "购物好价主力源，无可靠公开接口，本站不抓取其内容。点开看全部好价，用精选值/不值票数作质量旁证，下单前到商家页核价核库存。",
+      "obtain": "paid",
+      "source": "什么值得买（来源入口）",
+      "title": "什么值得买 · 全部好价",
+      "url": "https://faxian.smzdm.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "shopping",
+      "id": "entry-manmanbuy",
+      "note": "判断是不是历史低价先来这里查价格曲线。说不出比较基准的便宜不算好价。",
+      "obtain": "paid",
+      "source": "慢慢买（来源入口）",
+      "title": "慢慢买 · 历史价格核对",
+      "url": "https://www.manmanbuy.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-linuxdo",
+      "note": "AI 免费额度、API 试用、学生优惠线报集中地。本站尝试经 Jina Reader 抓取其福利羊毛 RSS，被拦时在信息源目录如实标状态；领取前核对官方活动页的额度和有效期。",
+      "obtain": "conditional",
+      "source": "LINUX DO（来源入口）",
+      "title": "LINUX DO · 福利羊毛板块",
+      "url": "https://linux.do/",
+      "verification": "unverified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-v2ex-ai",
+      "note": "本站已自动抓取该节点线报并标待核实。行动前读原文回复，确认没有已失效。",
+      "obtain": "conditional",
+      "source": "V2EX（来源入口）",
+      "title": "V2EX · 优惠信息节点",
+      "url": "https://www.v2ex.com/go/deals",
+      "verification": "unverified"
+    },
+    {
+      "category": "bank",
+      "id": "entry-iqnew",
+      "note": "银行立减金、话费充值、红包抽奖线报源，无可靠公开接口，本站不抓取其内容。领取前到银行或运营商官方页面核对门槛和有效期。",
+      "obtain": "conditional",
+      "source": "爱Q生活网（来源入口）",
+      "title": "爱Q生活网 · 银行立减金 / 话费红包",
+      "url": "https://www.iqnew.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "game",
+      "id": "entry-epic",
+      "note": "本站自动抓取官方接口并标已核实。限免期内领取入库后永久保留。",
+      "obtain": "free",
+      "source": "Epic Games Store（官方入口）",
+      "title": "Epic Games Store · 每周免费游戏",
+      "url": "https://store.epicgames.com/zh-CN/free-games",
+      "verification": "verified"
+    },
+    {
+      "category": "game",
+      "id": "entry-gamerpower",
+      "note": "本站自动抓取其公开接口，条目标待核实，领取前到目标商店官方页面确认。",
+      "obtain": "free",
+      "source": "GamerPower（来源入口）",
+      "title": "GamerPower · 免费游戏聚合",
+      "url": "https://www.gamerpower.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "software",
+      "id": "entry-software",
+      "note": "软件会员羊毛先走正规路径：商家官方活动页、首单或会员价、学生优惠、银行支付立减。要求填个人信息才解锁的优惠码直接当风险处理。",
+      "obtain": "trial",
+      "source": "官方优惠路径（入口说明）",
+      "title": "软件会员 · 先查官方学生/首单优惠",
+      "url": "https://www.v2ex.com/go/deals",
+      "verification": "unverified"
+    },
+    {
+      "category": "bank",
+      "id": "entry-unionpay",
+      "note": "银行/话费类没有可靠公开 feed，本站靠线报源关键词分流 + 官方入口核对。云闪付 App 内活动页查立减金、话费充值优惠，领取前核对门槛、有效期和指定支付方式。",
+      "obtain": "conditional",
+      "source": "云闪付（官方入口）",
+      "title": "云闪付 · 立减金 / 话费充值活动",
+      "url": "https://www.95516.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "bank",
+      "id": "entry-carrier",
+      "note": "移动/联通/电信官方 App 的活动专区常有话费红包、流量包和充值立减，无公开接口可抓。线报里的话费优惠行动前先到运营商官方渠道核对。",
+      "obtain": "conditional",
+      "source": "运营商官方渠道（入口说明）",
+      "title": "运营商官方 App · 话费红包 / 充值立减",
+      "url": "https://www.10086.cn/",
+      "verification": "unverified"
+    },
+    {
+      "category": "shopping",
+      "id": "entry-zuanke8",
+      "note": "中文线报老站，线报板块需登录查看、无公开 RSS，本站不带 cookie 抓取。0 元单、隐藏券线报多，行动前核对商家页价格。",
+      "obtain": "paid",
+      "source": "赚客吧（来源入口）",
+      "title": "赚客吧 · 线报板块",
+      "url": "http://www.zuanke8.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "shopping",
+      "id": "entry-0818",
+      "note": "京东优惠券/抽奖线报站，站点不稳定且无公开接口，本站不抓取。点开自己核对券面额、门槛和有效期。",
+      "obtain": "conditional",
+      "source": "0818团（来源入口）",
+      "title": "0818团 · 京东券 / 抽奖线报",
+      "url": "http://www.0818tuan.com/",
+      "verification": "unverified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-openrouter",
+      "note": "本站自动抓取其官方模型接口的免费模型并标已核实；免费层有速率限制，额度口径以官方页面为准。",
+      "obtain": "free",
+      "source": "OpenRouter（官方入口）",
+      "title": "OpenRouter · 免费模型列表",
+      "url": "https://openrouter.ai/models",
+      "verification": "verified"
+    },
+    {
+      "category": "game",
+      "id": "entry-steam",
+      "note": "本站自动抓取 Steam 官方特惠接口并标已核实（国区价格）。史低判断仍建议结合价格历史工具。",
+      "obtain": "paid",
+      "source": "Steam（官方入口）",
+      "title": "Steam · 特惠专区",
+      "url": "https://store.steampowered.com/specials",
+      "verification": "verified"
+    }
+  ],
+  "rss_feeds": [
+    {
+      "category": "shopping",
+      "enabled": false,
+      "id": "example-rss",
+      "limit": 20,
+      "name": "示例 RSS（默认关闭，改成你的源后把 enabled 设为 true）",
+      "obtain": "conditional",
+      "url": "https://example.com/feed.xml"
+    }
+  ]
+}

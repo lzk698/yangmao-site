@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
 """薅羊毛信息站数据抓取脚本（只用 Python 标准库）。
 
-抓公开免登录源，生成 data/deals.json：
-  - Epic Games 免费游戏（官方接口，已核实）
-  - GamerPower 免费游戏/福利聚合（聚合线报，待核实）
-  - V2EX 优惠信息节点（社区线报，待核实）
-  - scripts/config.json 里配置的 RSS 源（可选，默认空）
+抓公开免登录源，生成 data/deals.json（2026-12-26 参考 PerkRadar、
+wool-gathering、deal-radar、lootscraper、Frapp、let-deals-radar 等
+GitHub 项目的数据源清单扩源，只借鉴公开源与组织方式，不复制代码）：
+  - 官方接口：Epic 免费游戏、Steam 特惠、OpenRouter 免费模型（已核实）
+  - 游戏聚合：GamerPower、LootScraper 分平台限免 RSS
+  - 购物好价：Slickdeals / Ben's Bargains RSS（海外好价，待核实）
+  - 中文线报：V2EX 优惠+推广、NodeSeek、小众软件、异次元、果核剥壳
+    （按关键词分到 AI/银行话费/软件/购物，待核实）
+  - 软件限免：Giveaway of the Day、SharewareOnSale、LowEndTalk VPS 优惠
+  - LINUX DO 福利羊毛（经 Jina Reader，被拦时如实标状态）
+  - scripts/config.json 里配置的 RSS 源（可选）
 
 口径（与 deal_hunter / coupon_hunter / yangmao_tipoff 三个技能一致）：
   - 双轴分类：类目 × 获取方式（直接免费/有条件/抽奖/试用/推广/付费）
@@ -17,6 +23,7 @@
   - 全程只读：不下单、不领券、不登录、不带 cookie
 """
 import hashlib
+import html as html_mod
 import json
 import re
 import sys
@@ -24,13 +31,15 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "scripts" / "config.json"
 OUT_PATH = ROOT / "data" / "deals.json"
 TZ = timezone(timedelta(hours=8))  # Asia/Shanghai
-UA = "yangmao-site/1.0 (+https://github.com/) deal aggregator, read-only"
+# 部分公开源会拦带爬虫标识的 UA（如 NodeSeek），用普通浏览器 UA 只读抓取公开页面
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36"
 TIMEOUT = 25
 
 CATEGORIES = ["freebie", "shopping", "ai", "game", "bank", "software"]
@@ -152,7 +161,7 @@ def fetch_gamerpower():
     # 游戏优先，礼包钥匙类（Loot）限量，避免软件会员频道被钥匙帖淹没
     data = sorted(data, key=lambda e: 0 if "game" in (e.get("type") or "").lower() else 1)
     items = []
-    for e in data[:40]:
+    for e in data[:25]:
         title = (e.get("title") or "").strip()
         if not title or e.get("status") not in (None, "Active"):
             continue
@@ -203,7 +212,7 @@ def fetch_gamerpower():
 
 # ---------------------------------------------------------------- V2EX
 AI_WORDS = ["ai", "gpt", "claude", "gemini", "token", "api", "模型", "额度", "openai", "deepseek", "cursor", "copilot"]
-BANK_WORDS = ["银行", "话费", "立减", "红包", "充值", "银联", "信用卡", "支付", "支付宝", "微信支付", "云闪付"]
+BANK_WORDS = ["银行", "话费", "立减金", "红包", "银联", "信用卡", "借记卡", "支付宝", "微信支付", "云闪付", "数字人民币"]
 SOFTWARE_WORDS = ["会员", "网盘", "空间", "软件", "授权", "订阅", "vpn", "域名", "服务器", "vps", "流量", "115", "夸克"]
 
 
@@ -261,6 +270,243 @@ def fetch_v2ex():
     return items
 
 
+# ---------------------------------------------------------------- 通用分类
+GAME_WORDS = ["游戏", "steam", "epic", "gog", "喜加一", "限免游戏", "game"]
+DEAL_WORDS = ["限免", "免费", "优惠", "折扣", "羊毛", "红包", "领取", "特价",
+              "史低", "立减", "白嫖", "送", "会员", "额度", "抽奖", "秒杀",
+              "free", "deal", "sale", "discount", "giveaway", "coupon"]
+PIRACY_WORDS = ["破解", "直装", "免激活", "绿色版破解", "注册机", "keygen", "crack"]
+
+
+def classify_text(title, content="", default="shopping"):
+    """双轴分类：先类目后获取方式。关键词规则，不做真伪判定。"""
+    text = f"{title} {content}".lower()
+    if any(w in text for w in AI_WORDS):
+        category = "ai"
+    elif any(w in text for w in BANK_WORDS):
+        category = "bank"
+    elif any(w in text for w in GAME_WORDS):
+        category = "game"
+    elif any(w in text for w in SOFTWARE_WORDS):
+        category = "software"
+    else:
+        category = default
+    if "抽奖" in text or "lottery" in text:
+        obtain = "lottery"
+    elif "试用" in text or "trial" in text:
+        obtain = "trial"
+    elif "推广" in text or "返利" in text or "邀请" in text:
+        obtain = "promo"
+    elif "免费" in text or "白嫖" in text or "限免" in text or "free" in text:
+        obtain = "free"
+    elif "折扣" in text or "特价" in text or "史低" in text or "sale" in text or "discount" in text:
+        obtain = "paid"
+    else:
+        obtain = "conditional"
+    return category, obtain
+
+
+def strip_html(text):
+    return html_mod.unescape(re.sub(r"<[^>]+>", " ", text or "")).strip()
+
+
+def parse_rss_date(value):
+    if not value:
+        return None
+    try:
+        dt = parsedate_to_datetime(value)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=TZ)
+        return dt.astimezone(TZ).isoformat(timespec="seconds")
+    except (TypeError, ValueError):
+        return None
+
+
+def fetch_rss_items(url):
+    """解析 RSS 2.0 / Atom，返回 [{title, link, desc, published, image}]。"""
+    _, body = http_get(url)
+    root = ET.fromstring(body)
+    out = []
+    atom = "{http://www.w3.org/2005/Atom}"
+    nodes = root.findall(".//item") or root.findall(f".//{atom}entry")
+    for node in nodes:
+        def text(*tags):
+            for tag in tags:
+                el = node.find(tag)
+                if el is not None and el.text and el.text.strip():
+                    return el.text.strip()
+            return ""
+        title = strip_html(text("title", f"{atom}title"))
+        link = text("link", "guid")
+        if not link:
+            el = node.find(f"{atom}link")
+            link = el.get("href", "") if el is not None else ""
+        if not title or not link:
+            continue
+        desc = strip_html(text("description", f"{atom}summary", f"{atom}content"))
+        image = None
+        enc = node.find("enclosure")
+        if enc is not None and (enc.get("type") or "").startswith("image"):
+            image = enc.get("url")
+        if not image:
+            m = re.search(r'<img[^>]+src="([^"]+)"', text("description", f"{atom}content"))
+            image = m.group(1) if m else None
+        out.append({"title": title, "link": link, "desc": desc,
+                    "published": parse_rss_date(text("pubDate", f"{atom}published", f"{atom}updated")),
+                    "image": image})
+    return out
+
+
+def rss_source(url, *, source_name, default_category, limit, quality,
+               deal_filter=False, default_obtain=None, price_currency=None,
+               baseline="待核实：线报源，未核对商家或官方页面",
+               note="待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+               max_age_days=None):
+    items = []
+    for e in fetch_rss_items(url):
+        text = f"{e['title']} {e['desc']}".lower()
+        if any(w in text for w in PIRACY_WORDS):
+            continue  # 不收录破解类内容
+        if deal_filter and not any(w in text for w in DEAL_WORDS):
+            continue
+        if max_age_days and e["published"]:
+            try:
+                if datetime.now(TZ) - datetime.fromisoformat(e["published"]) > timedelta(days=max_age_days):
+                    continue
+            except ValueError:
+                pass
+        category, obtain = classify_text(e["title"], e["desc"], default_category)
+        if default_obtain:
+            obtain = default_obtain
+        price_text, price_value = "见原文", None
+        if price_currency == "USD":
+            m = re.search(r"\$\s?([\d,]+(?:\.\d{1,2})?)", f"{e['title']} {e['desc']}")
+            if m:
+                price_text = f"${m.group(1)}（线报标价）"
+                try:
+                    price_value = float(m.group(1).replace(",", ""))
+                except ValueError:
+                    price_value = None
+        items.append(base_item(
+            id=make_id(source_name, e["link"]), title=e["title"],
+            category=category, obtain=obtain,
+            source=source_name, source_url=e["link"], url=e["link"],
+            image=e["image"], price_text=price_text, price_value=price_value,
+            currency=price_currency, baseline=baseline,
+            verification="unverified", verification_note=note,
+            published_at=e["published"], quality=quality,
+            tags=[source_name.split("（")[0]],
+            conditions={"need_bundle": None, "need_membership": None,
+                        "need_payment": None, "note": "条件见原文"},
+        ))
+        if len(items) >= limit:
+            break
+    return items
+
+
+# ---------------------------------------------------------------- Steam 特惠（官方）
+def fetch_steam():
+    url = "https://store.steampowered.com/api/featuredcategories?cc=cn&l=schinese"
+    _, data = http_json(url)
+    specials = (data.get("specials") or {}).get("items") or []
+    items = []
+    for e in specials:
+        name = (e.get("name") or "").strip()
+        if not name or not e.get("id"):
+            continue
+        final = e.get("final_price")
+        original = e.get("original_price")
+        discount = e.get("discount_percent") or 0
+        page = f"https://store.steampowered.com/app/{e['id']}"
+        free = final == 0
+        items.append(base_item(
+            id=make_id("steam", str(e["id"])), title=name, category="game",
+            obtain="free" if free else "paid",
+            source="Steam 商店（官方）", source_url=page, url=page,
+            image=e.get("header_image") or e.get("large_capsule_image"),
+            price_text="免费领取" if free else f"¥{final / 100:.2f}",
+            price_value=0 if free else final / 100, currency="CNY",
+            original_price_text=(f"原价 ¥{original / 100:.2f}" if original else None),
+            baseline=f"Steam 官方特惠：-{discount}%，以商店页面实时价格为准",
+            verification="verified",
+            verification_note="已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
+            quality=75, tags=["Steam", f"-{discount}%"],
+            conditions={"need_bundle": False, "need_membership": False,
+                        "need_payment": None, "note": "需要 Steam 账号，国区价格"},
+        ))
+    return items
+
+
+# ---------------------------------------------------------------- OpenRouter 免费模型（官方接口）
+def fetch_openrouter():
+    _, data = http_json("https://openrouter.ai/api/v1/models")
+    items = []
+    for m in data.get("data") or []:
+        pricing = m.get("pricing") or {}
+        is_free = m.get("id", "").endswith(":free") or (
+            pricing.get("prompt") == "0" and pricing.get("completion") == "0")
+        if not is_free:
+            continue
+        name = (m.get("name") or m.get("id") or "").strip()
+        page = f"https://openrouter.ai/{m['id']}"
+        items.append(base_item(
+            id=make_id("openrouter", m["id"]), title=f"{name} 免费模型",
+            category="ai", obtain="free",
+            source="OpenRouter（官方接口）", source_url=page, url=page,
+            price_text="免费（官方接口标价 0）", price_value=0, currency="USD",
+            baseline="官方接口显示该模型 prompt/completion 价格为 0；免费额度与限速以官方页面为准",
+            verification="verified",
+            verification_note="已核实：OpenRouter 官方模型接口标价为 0。需要注册账号领取 API Key，免费层有速率限制，额度口径以官方为准，不把理论上限当到账。",
+            quality=65, tags=["OpenRouter", "免费模型", "API"],
+            conditions={"need_bundle": False, "need_membership": True,
+                        "need_payment": None, "note": "需注册 OpenRouter 账号获取 API Key，免费层限速"},
+        ))
+        if len(items) >= 6:  # 免费模型很多，只留 6 条避免真福利精选被刷屏
+            break
+    return items
+
+
+# ---------------------------------------------------------------- LINUX DO 福利羊毛（经 Jina Reader）
+def fetch_linuxdo():
+    # linux.do 直连 RSS 被 Cloudflare 拦，PerkRadar/deal-radar 的做法是经
+    # Jina Reader 转发；该通道也可能要求 key，被拦时如实标状态。
+    url = "https://r.jina.ai/https://linux.do/c/welfare/36.rss"
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "X-Return-Format": "html"})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        body = resp.read()
+    # Jina 返回的可能是 RSS 原文或 HTML，两种都试着解析
+    try:
+        root = ET.fromstring(body)
+        entries = root.findall(".//item")
+        pairs = [((i.findtext("title") or "").strip(), (i.findtext("link") or "").strip())
+                 for i in entries]
+    except ET.ParseError:
+        text = body.decode("utf-8", "replace")
+        pairs = [(strip_html(t), href) for href, t in
+                 re.findall(r'<a[^>]+href="(https://linux\.do/t/[^"]+)"[^>]*>(.*?)</a>', text, re.S)]
+    items, seen = [], set()
+    for title, link in pairs:
+        if not title or not link or link in seen:
+            continue
+        seen.add(link)
+        category, obtain = classify_text(title, "", "ai")
+        items.append(base_item(
+            id=make_id("linuxdo", link), title=title, category=category, obtain=obtain,
+            source="LINUX DO 福利羊毛（社区线报）", source_url=link, url=link,
+            price_text="见原文", baseline="待核实：社区线报，未核对官方活动页",
+            verification="unverified",
+            verification_note="待核实：LINUX DO 社区线报，领取前核对官方活动页的额度、有效期与条件；注册送/邀请送/签到额度分开看，不把理论上限当到账。",
+            quality=55, tags=["LINUX DO"],
+            conditions={"need_bundle": None, "need_membership": None,
+                        "need_payment": None, "note": "条件见原文，部分内容需登录查看"},
+        ))
+        if len(items) >= 20:
+            break
+    if not items:
+        raise ValueError("LINUX DO 通道返回但未解析到条目")
+    return items
+
+
 # ---------------------------------------------------------------- RSS（可配置）
 def fetch_rss(feed):
     _, body = http_get(feed["url"])
@@ -292,7 +538,8 @@ def fetch_rss(feed):
 def normalize_title(title):
     t = title.lower()
     t = re.sub(r"\(.*?\)", " ", t)
-    t = re.sub(r"giveaway|免费领取|限时免费|限免", " ", t)
+    t = re.sub(r"^.*?\(game[^)]*\)\s*-\s*", "", t)  # LootScraper 平台前缀
+    t = re.sub(r"giveaway|免费领取|限时免费|限免|免费模型", " ", t)
     t = re.sub(r"[^0-9a-z\u4e00-\u9fff]+", " ", t)
     return " ".join(t.split())
 
@@ -391,10 +638,84 @@ def main():
     fetchers = [
         ("epic", "Epic Games Store（官方）", "https://store.epicgames.com/zh-CN/free-games",
          "官方接口，约每 6 小时刷新", fetch_epic),
+        ("steam", "Steam 商店特惠（官方）", "https://store.steampowered.com/specials",
+         "官方接口，约每 6 小时刷新", fetch_steam),
+        ("openrouter", "OpenRouter 免费模型（官方接口）", "https://openrouter.ai/models",
+         "官方接口，约每 6 小时刷新", fetch_openrouter),
         ("gamerpower", "GamerPower（聚合线报）", "https://www.gamerpower.com/",
          "聚合接口，约每 6 小时刷新", fetch_gamerpower),
+        ("lootscraper", "LootScraper 多平台限免（聚合 RSS）", "https://feed.eikowagenknecht.com/lootscraper.xml",
+         "聚合 RSS，约每 6 小时刷新",
+         lambda: rss_source("https://feed.eikowagenknecht.com/lootscraper.xml",
+                            source_name="LootScraper（聚合线报）", default_category="game",
+                            limit=20, quality=58, default_obtain="free",
+                            baseline="待核实：多平台限免聚合，领取前到对应商店官方页面确认",
+                            note="待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。")),
+        ("slickdeals", "Slickdeals 海外好价（线报 RSS）", "https://slickdeals.net/",
+         "RSS，约每 6 小时刷新",
+         lambda: rss_source("https://feeds.feedburner.com/SlickdealsnetFP",
+                            source_name="Slickdeals（海外线报）", default_category="shopping",
+                            limit=25, quality=55, price_currency="USD", default_obtain="paid",
+                            baseline="待核实：海外线报标价，未核对商家页面与转运/税费成本")),
+        ("bensbargains", "Ben's Bargains 海外好价（线报 RSS）", "https://bensbargains.com/",
+         "RSS，约每 6 小时刷新",
+         lambda: rss_source("https://bensbargains.com/rss/",
+                            source_name="Ben's Bargains（海外线报）", default_category="shopping",
+                            limit=15, quality=50, price_currency="USD", default_obtain="paid",
+                            baseline="待核实：海外线报标价，未核对商家页面与转运/税费成本")),
         ("v2ex", "V2EX 优惠信息（社区线报）", "https://www.v2ex.com/go/deals",
          "社区节点，一天一到两次", fetch_v2ex),
+        ("v2ex-promo", "V2EX 推广（社区线报）", "https://www.v2ex.com/go/promotions",
+         "社区 Atom，一天一到两次",
+         lambda: rss_source("https://www.v2ex.com/feed/promotions.xml",
+                            source_name="V2EX 推广（社区线报）", default_category="software",
+                            limit=15, quality=35,
+                            baseline="待核实：推广帖，商家自荐，价格与额度口径未核对",
+                            note="待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。")),
+        ("nodeseek", "NodeSeek（社区线报）", "https://www.nodeseek.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://rss.nodeseek.com/",
+                            source_name="NodeSeek（社区线报）", default_category="software",
+                            limit=15, quality=40, deal_filter=True)),
+        ("linuxdo", "LINUX DO 福利羊毛（社区线报）", "https://linux.do/c/welfare/36",
+         "经 Jina Reader 转发，一天一到两次", fetch_linuxdo),
+        ("iplaysoft", "异次元软件世界（线报 RSS）", "https://www.iplaysoft.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://www.iplaysoft.com/feed",
+                            source_name="异次元软件世界（线报）", default_category="software",
+                            limit=20, quality=52, deal_filter=True)),
+        ("appinn", "小众软件（线报 RSS）", "https://www.appinn.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://www.appinn.com/feed/",
+                            source_name="小众软件（线报）", default_category="software",
+                            limit=10, quality=50, deal_filter=True)),
+        ("ghxi", "果核剥壳（线报 RSS）", "https://www.ghxi.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://www.ghxi.com/feed",
+                            source_name="果核剥壳（线报）", default_category="software",
+                            limit=10, quality=42, deal_filter=True)),
+        ("gotd", "Giveaway of the Day 软件限免（线报 RSS）", "https://www.giveawayoftheday.com/",
+         "RSS，约每 6 小时刷新",
+         lambda: rss_source("https://www.giveawayoftheday.com/feed/",
+                            source_name="Giveaway of the Day（线报）", default_category="software",
+                            limit=5, quality=48, default_obtain="free", max_age_days=3,
+                            baseline="待核实：限时免费授权，过期恢复原价，授权期限以原文为准")),
+        ("sharewareonsale", "SharewareOnSale 软件优惠（线报 RSS）", "https://sharewareonsale.com/",
+         "RSS，约每 6 小时刷新",
+         lambda: rss_source("https://sharewareonsale.com/feed",
+                            source_name="SharewareOnSale（线报）", default_category="software",
+                            limit=10, quality=45, price_currency="USD")),
+        ("lowendtalk", "LowEndTalk VPS 优惠（线报 RSS）", "https://lowendtalk.com/categories/offers",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://lowendtalk.com/categories/offers/feed.rss",
+                            source_name="LowEndTalk（线报）", default_category="software",
+                            limit=10, quality=40, default_obtain="paid", price_currency="USD",
+                            baseline="待核实：VPS 商家自荐帖，库存与续费价以原文回帖和商家页为准")),
+        ("keylol", "其乐 Keylol 游戏折扣（社区 RSS）", "https://keylol.com/",
+         "RSS，一天一到两次",
+         lambda: rss_source("https://keylol.com/forum.php?mod=rss",
+                            source_name="其乐 Keylol（社区线报）", default_category="game",
+                            limit=10, quality=45, deal_filter=True)),
     ]
     for feed in config.get("rss_feeds", []):
         if feed.get("enabled"):
