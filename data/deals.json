@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-26T23:56:43+08:00",
+  "generated_at": "2026-12-27T00:08:25+08:00",
   "timezone": "Asia/Shanghai",
   "note": "只读聚合公开线报，不下单不领券。价格、优惠码、截止时间以原文和商家官方页面为准；标待核实的条目行动前务必核对。",
   "items": [
     {
-      "id": "78ccfe64d4d756ee",
-      "title": "DEATHLOOP",
+      "id": "de53a51934dd18fb",
+      "title": "UNBEATABLE",
       "category": "game",
       "obtain": "free",
       "source": "Epic Games Store（官方）",
-      "source_url": "https://store.epicgames.com/zh-CN/p/deathloop",
-      "url": "https://store.epicgames.com/zh-CN/p/deathloop",
-      "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
+      "source_url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49",
+      "url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49",
+      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
       "price_text": "免费领取",
       "original_price_text": null,
       "price_value": 0,
       "currency": "CNY",
       "baseline": "官方限免：限免期内免费领取，入库后永久保留",
       "verification": "verified",
-      "verification_note": "已核实：Epic 官方接口显示当前限免，领取窗口见截止时间。（同款已合并 2 个来源）",
-      "published_at": "2026-12-25T16:00:00.000Z",
-      "starts_at": "2026-12-25T16:00:00.000Z",
-      "expires_at": "2026-12-26T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "verification_note": "已核实：Epic 官方接口显示当前限免，领取窗口见截止时间。",
+      "published_at": "2026-12-26T16:00:00.000Z",
+      "starts_at": "2026-12-26T16:00:00.000Z",
+      "expires_at": "2026-12-27T16:00:00.000Z",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -38,11 +38,7 @@
       "sources": [
         {
           "name": "Epic Games Store（官方）",
-          "url": "https://store.epicgames.com/zh-CN/p/deathloop"
-        },
-        {
-          "name": "GamerPower（聚合线报）",
-          "url": "https://www.gamerpower.com/deathloop-epic-games-giveaway"
+          "url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49"
         }
       ]
     },
@@ -65,7 +61,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -104,7 +100,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -143,7 +139,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -182,7 +178,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -199,6 +195,45 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/413150"
+        }
+      ]
+    },
+    {
+      "id": "152a884f7c1d1412",
+      "title": "双影奇境",
+      "category": "game",
+      "obtain": "paid",
+      "source": "Steam 商店（官方）",
+      "source_url": "https://store.steampowered.com/app/2001120",
+      "url": "https://store.steampowered.com/app/2001120",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+      "price_text": "¥118.80",
+      "original_price_text": "原价 ¥198.00",
+      "price_value": 118.8,
+      "currency": "CNY",
+      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
+      "verification": "verified",
+      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
+      "published_at": null,
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:02+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "需要 Steam 账号，国区价格"
+      },
+      "coupon": null,
+      "quality": 75,
+      "tags": [
+        "Steam",
+        "-40%"
+      ],
+      "sources": [
+        {
+          "name": "Steam 商店（官方）",
+          "url": "https://store.steampowered.com/app/2001120"
         }
       ]
     },
@@ -221,7 +256,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -260,7 +295,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -277,84 +312,6 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/1245620"
-        }
-      ]
-    },
-    {
-      "id": "152a884f7c1d1412",
-      "title": "双影奇境",
-      "category": "game",
-      "obtain": "paid",
-      "source": "Steam 商店（官方）",
-      "source_url": "https://store.steampowered.com/app/2001120",
-      "url": "https://store.steampowered.com/app/2001120",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
-      "price_text": "¥118.80",
-      "original_price_text": "原价 ¥198.00",
-      "price_value": 118.8,
-      "currency": "CNY",
-      "baseline": "Steam 官方特惠：-40%，以商店页面实时价格为准",
-      "verification": "verified",
-      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
-      "conditions": {
-        "need_bundle": false,
-        "need_membership": false,
-        "need_payment": null,
-        "note": "需要 Steam 账号，国区价格"
-      },
-      "coupon": null,
-      "quality": 75,
-      "tags": [
-        "Steam",
-        "-40%"
-      ],
-      "sources": [
-        {
-          "name": "Steam 商店（官方）",
-          "url": "https://store.steampowered.com/app/2001120"
-        }
-      ]
-    },
-    {
-      "id": "0c099a199baacc61",
-      "title": "Red Dead Redemption 2",
-      "category": "game",
-      "obtain": "paid",
-      "source": "Steam 商店（官方）",
-      "source_url": "https://store.steampowered.com/app/1174180",
-      "url": "https://store.steampowered.com/app/1174180",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-      "price_text": "¥69.75",
-      "original_price_text": "原价 ¥279.00",
-      "price_value": 69.75,
-      "currency": "CNY",
-      "baseline": "Steam 官方特惠：-75%，以商店页面实时价格为准",
-      "verification": "verified",
-      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
-      "conditions": {
-        "need_bundle": false,
-        "need_membership": false,
-        "need_payment": null,
-        "note": "需要 Steam 账号，国区价格"
-      },
-      "coupon": null,
-      "quality": 75,
-      "tags": [
-        "Steam",
-        "-75%"
-      ],
-      "sources": [
-        {
-          "name": "Steam 商店（官方）",
-          "url": "https://store.steampowered.com/app/1174180"
         }
       ]
     },
@@ -377,7 +334,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -394,6 +351,45 @@
         {
           "name": "Steam 商店（官方）",
           "url": "https://store.steampowered.com/app/1091500"
+        }
+      ]
+    },
+    {
+      "id": "e7904fbcbca6642e",
+      "title": "Overcooked! 2",
+      "category": "game",
+      "obtain": "paid",
+      "source": "Steam 商店（官方）",
+      "source_url": "https://store.steampowered.com/app/728880",
+      "url": "https://store.steampowered.com/app/728880",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/3ebab1a37d85815dd61b2193adf6232e13446217/header_schinese.jpg?t=1797850430",
+      "price_text": "¥24.50",
+      "original_price_text": "原价 ¥98.00",
+      "price_value": 24.5,
+      "currency": "CNY",
+      "baseline": "Steam 官方特惠：-75%，以商店页面实时价格为准",
+      "verification": "verified",
+      "verification_note": "已核实：Steam 官方接口特惠价，截止时间接口未公布，下单前在商店页确认。",
+      "published_at": null,
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:02+08:00",
+      "conditions": {
+        "need_bundle": false,
+        "need_membership": false,
+        "need_payment": null,
+        "note": "需要 Steam 账号，国区价格"
+      },
+      "coupon": null,
+      "quality": 75,
+      "tags": [
+        "Steam",
+        "-75%"
+      ],
+      "sources": [
+        {
+          "name": "Steam 商店（官方）",
+          "url": "https://store.steampowered.com/app/728880"
         }
       ]
     },
@@ -416,7 +412,7 @@
       "published_at": null,
       "starts_at": "2026-12-27T16:00:00.000Z",
       "expires_at": "2026-12-28T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:56:26+08:00",
+      "collected_at": "2026-12-27T00:08:02+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": false,
@@ -433,45 +429,6 @@
         {
           "name": "Epic Games Store（官方）",
           "url": "https://store.epicgames.com/zh-CN/p/[]"
-        }
-      ]
-    },
-    {
-      "id": "de53a51934dd18fb",
-      "title": "UNBEATABLE",
-      "category": "game",
-      "obtain": "conditional",
-      "source": "Epic Games Store（官方）",
-      "source_url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49",
-      "url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49",
-      "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-      "price_text": "即将限免",
-      "original_price_text": null,
-      "price_value": 0,
-      "currency": "CNY",
-      "baseline": "官方预告：尚未开领，到开始时间后免费领取",
-      "verification": "verified",
-      "verification_note": "已核实：Epic 官方接口预告，尚未开领，不要提前当作可领福利。",
-      "published_at": null,
-      "starts_at": "2026-12-26T16:00:00.000Z",
-      "expires_at": "2026-12-27T16:00:00.000Z",
-      "collected_at": "2026-12-26T23:56:26+08:00",
-      "conditions": {
-        "need_bundle": false,
-        "need_membership": false,
-        "need_payment": null,
-        "note": "尚未开领，需要 Epic 账号"
-      },
-      "coupon": null,
-      "quality": 70,
-      "tags": [
-        "Epic",
-        "即将开领"
-      ],
-      "sources": [
-        {
-          "name": "Epic Games Store（官方）",
-          "url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49"
         }
       ]
     },
@@ -494,7 +451,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -534,7 +491,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -574,7 +531,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -614,7 +571,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -654,7 +611,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -694,7 +651,7 @@
       "published_at": null,
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:27+08:00",
+      "collected_at": "2026-12-27T00:08:03+08:00",
       "conditions": {
         "need_bundle": false,
         "need_membership": true,
@@ -712,6 +669,158 @@
         {
           "name": "OpenRouter（官方接口）",
           "url": "https://openrouter.ai/liquid/lfm-3-1.7b:free"
+        }
+      ]
+    },
+    {
+      "id": "b037b8e4d19833ec",
+      "title": "Evernote turns AI-driven discovery into paid subscriptions",
+      "category": "ai",
+      "obtain": "trial",
+      "source": "OpenAI 官方博客",
+      "source_url": "https://openai.com/ads/customers/evernote",
+      "url": "https://openai.com/ads/customers/evernote",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "官方公告：ChatGPT/Codex 价格、订阅与额度口径以原文和官方定价页为准",
+      "verification": "unverified",
+      "verification_note": "官方公告：行动前打开原文核对价格、额度与生效时间；个人额度重置时间登录后在用量页查看。",
+      "published_at": "2026-10-29T03:40:49+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:22+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 70,
+      "tags": [
+        "OpenAI 官方博客"
+      ],
+      "sources": [
+        {
+          "name": "OpenAI 官方博客",
+          "url": "https://openai.com/ads/customers/evernote"
+        }
+      ]
+    },
+    {
+      "id": "30d3e7279f449aa2",
+      "title": "Linked billing on the Claude Platform",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "Claude 官方博客",
+      "source_url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "官方公告：Claude 订阅价、限额与重置规则以原文和官方定价/限额页为准",
+      "verification": "unverified",
+      "verification_note": "官方公告：行动前打开原文核对价格、额度与生效时间；个人重置时间在 Claude 设置的用量页查看。",
+      "published_at": "2026-11-17T08:00:00+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:25+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 70,
+      "tags": [
+        "Claude 官方博客"
+      ],
+      "sources": [
+        {
+          "name": "Claude 官方博客",
+          "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform"
+        }
+      ]
+    },
+    {
+      "id": "f3f1306096cde070",
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "Claude 官方博客",
+      "source_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "官方公告：Claude 订阅价、限额与重置规则以原文和官方定价/限额页为准",
+      "verification": "unverified",
+      "verification_note": "官方公告：行动前打开原文核对价格、额度与生效时间；个人重置时间在 Claude 设置的用量页查看。",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:25+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 70,
+      "tags": [
+        "Claude 官方博客"
+      ],
+      "sources": [
+        {
+          "name": "Claude 官方博客",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        }
+      ]
+    },
+    {
+      "id": "217c6e0654d048d1",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "Google AI 官方博客",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "官方公告：Gemini/Google AI 订阅价与限额口径以原文和官方定价页为准",
+      "verification": "unverified",
+      "verification_note": "官方公告：行动前打开原文核对价格、额度与生效时间；个人限额重置以 Gemini 设置里的用量页为准。",
+      "published_at": "2026-12-10T06:30:00+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:23+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 70,
+      "tags": [
+        "Google AI 官方博客"
+      ],
+      "sources": [
+        {
+          "name": "Google AI 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
         }
       ]
     },
@@ -734,7 +843,7 @@
       "published_at": "2026-11-27T08:53:52+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -773,7 +882,7 @@
       "published_at": "2026-11-27T18:10:28+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -812,7 +921,7 @@
       "published_at": "2026-12-09T20:50:37+08:00",
       "starts_at": null,
       "expires_at": "2027-01-09T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -851,7 +960,7 @@
       "published_at": "2026-12-09T20:59:19+08:00",
       "starts_at": null,
       "expires_at": "2027-01-09T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -890,7 +999,7 @@
       "published_at": "2026-12-11T10:38:44+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -929,7 +1038,7 @@
       "published_at": "2026-12-14T17:50:51+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -968,7 +1077,7 @@
       "published_at": "2026-12-15T18:42:05+08:00",
       "starts_at": null,
       "expires_at": "2027-01-03T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1007,7 +1116,7 @@
       "published_at": "2026-12-23T08:01:47+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1046,7 +1155,7 @@
       "published_at": "2026-12-23T08:07:10+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1085,7 +1194,7 @@
       "published_at": "2026-12-23T09:03:43+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1124,7 +1233,7 @@
       "published_at": "2026-12-23T09:13:46+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1163,7 +1272,7 @@
       "published_at": "2026-12-23T09:20:43+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:59+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1202,7 +1311,7 @@
       "published_at": "2026-12-23T09:42:34+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1241,7 +1350,7 @@
       "published_at": "2026-12-23T14:20:40+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1280,7 +1389,7 @@
       "published_at": "2026-12-23T14:53:19+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1319,7 +1428,7 @@
       "published_at": "2026-12-23T15:49:40+08:00",
       "starts_at": null,
       "expires_at": "2026-12-31T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1358,7 +1467,7 @@
       "published_at": "2026-12-25T08:36:43+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1397,7 +1506,7 @@
       "published_at": "2026-12-25T08:37:00+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1436,7 +1545,7 @@
       "published_at": "2026-12-25T09:37:18+08:00",
       "starts_at": null,
       "expires_at": "2027-01-01T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1475,7 +1584,7 @@
       "published_at": "2026-12-25T09:37:18+08:00",
       "starts_at": null,
       "expires_at": "2027-01-05T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1514,7 +1623,7 @@
       "published_at": "2026-12-25T09:38:18+08:00",
       "starts_at": null,
       "expires_at": "2026-12-28T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1553,7 +1662,7 @@
       "published_at": "2026-12-25T17:02:30+08:00",
       "starts_at": null,
       "expires_at": "2026-12-29T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1592,7 +1701,7 @@
       "published_at": "2026-12-25T21:16:39+08:00",
       "starts_at": null,
       "expires_at": "2027-01-02T23:59:00+08:00",
-      "collected_at": "2026-12-26T23:56:28+08:00",
+      "collected_at": "2026-12-27T00:08:04+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1628,10 +1737,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-10-09T02:00:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1666,10 +1775,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-11-17T20:00:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1704,10 +1813,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-11-25T03:00:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1742,10 +1851,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-11-29T20:00:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1780,10 +1889,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-04T02:00:49+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1818,10 +1927,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-04T02:00:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1856,10 +1965,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-11T03:00:39+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1894,10 +2003,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-11T20:00:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1932,10 +2041,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-12T20:00:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -1970,10 +2079,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-15T23:15:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2008,10 +2117,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-15T23:15:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2046,10 +2155,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-15T23:15:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2084,10 +2193,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-17T20:00:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2122,10 +2231,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-17T20:00:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2160,10 +2269,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-18T03:00:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2198,10 +2307,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-18T03:02:13+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2236,10 +2345,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-18T03:02:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2274,10 +2383,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-18T20:00:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2312,10 +2421,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-18T20:00:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2350,10 +2459,10 @@
       "baseline": "待核实：多平台限免聚合，领取前到对应商店官方页面确认",
       "verification": "unverified",
       "verification_note": "待核实：LootScraper 聚合线报（Epic/Steam/GOG/Humble/Prime 等），领取前到目标商店确认仍可免费领取及地区限制。",
-      "published_at": null,
+      "published_at": "2026-12-19T20:00:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:05+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2391,7 +2500,7 @@
       "published_at": "2026-11-27T14:31:39+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2429,7 +2538,7 @@
       "published_at": "2026-11-30T07:42:59+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2467,7 +2576,7 @@
       "published_at": "2026-12-01T02:34:06+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2505,7 +2614,7 @@
       "published_at": "2026-12-03T11:37:14+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2543,7 +2652,7 @@
       "published_at": "2026-12-07T06:29:49+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2581,7 +2690,7 @@
       "published_at": "2026-12-14T14:07:42+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2619,7 +2728,7 @@
       "published_at": "2026-12-18T22:57:31+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2657,7 +2766,7 @@
       "published_at": "2026-12-19T14:15:32+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:39+08:00",
+      "collected_at": "2026-12-27T00:08:17+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2673,196 +2782,6 @@
         {
           "name": "Slickdeals VPN（海外线报）",
           "url": "https://slickdeals.net/f/20558790-19-99-1-yr-nordvpn-cybersecurity-software-subscription-10-devices-digital-code-at-woot?utm_source=rss&utm_content=def&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "6e5fd6a6fce65763",
-      "title": "Detroit: Become Human (PC Digital Download) $4",
-      "category": "game",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20588484-detroit-become-human-pc-digital-download-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20588484-detroit-become-human-pc-digital-download-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$4（线报标价）",
-      "original_price_text": null,
-      "price_value": 4.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T16:05:17+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20588484-detroit-become-human-pc-digital-download-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "c041a58e5ae1b1c7",
-      "title": "Streets of Rage 4 (Nintendo Switch Digital Download) $5",
-      "category": "shopping",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20579205-streets-of-rage-4-nintendo-switch-digital-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20579205-streets-of-rage-4-nintendo-switch-digital-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$5（线报标价）",
-      "original_price_text": null,
-      "price_value": 5.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T16:07:26+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20579205-streets-of-rage-4-nintendo-switch-digital-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "7e84332ff445f5ab",
-      "title": "Costco Members: 16-Pc Anchor Hocking TrueSeal Glass Food Storage Set $23 + Free S&H",
-      "category": "shopping",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20586810-anchor-hocking-trueseal-16-piece-glass-food-storage-set-22-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20586810-anchor-hocking-trueseal-16-piece-glass-food-storage-set-22-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$23（线报标价）",
-      "original_price_text": null,
-      "price_value": 23.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T16:27:08+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20586810-anchor-hocking-trueseal-16-piece-glass-food-storage-set-22-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "c50536124f4f7764",
-      "title": "Typhur Sync Gold Lite Wireless Meat Thermometer (Orange) $25 + Free S&H",
-      "category": "shopping",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20580861-typhur-sync-gold-lite-wireless-meat-thermometer-orange-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20580861-typhur-sync-gold-lite-wireless-meat-thermometer-orange-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$25（线报标价）",
-      "original_price_text": null,
-      "price_value": 25.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T16:50:04+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20580861-typhur-sync-gold-lite-wireless-meat-thermometer-orange-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "684b9036d2279d35",
-      "title": "Samurai Jack: The Complete Series (Digital HD TV Show) $20",
-      "category": "ai",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$20（线报标价）",
-      "original_price_text": null,
-      "price_value": 20.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T16:52:52+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20586933-samurai-jack-the-complete-series-2001-digital-hd-tv-show-19-99-via-vudu-fandango-at-home-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ]
     },
@@ -2885,7 +2804,7 @@
       "published_at": "2026-12-26T16:54:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2923,7 +2842,7 @@
       "published_at": "2026-12-26T17:06:43+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -2939,44 +2858,6 @@
         {
           "name": "Slickdeals（海外线报）",
           "url": "https://slickdeals.net/f/20581002-6-49-or-6-17-10-pk-panasonic-cr2032-3v-lithium-coin-cell-batteries-at-amazon-64-9-each?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "eea248114c00c47d",
-      "title": "10.75-Oz Campbell's Condensed Tomato Soup $0.45 w/ S&S",
-      "category": "shopping",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20590134-campbell-s-condensed-tomato-soup-10-75-oz-can-0-47-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20590134-campbell-s-condensed-tomato-soup-10-75-oz-can-0-47-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$0.45（线报标价）",
-      "original_price_text": null,
-      "price_value": 0.45,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T17:07:43+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20590134-campbell-s-condensed-tomato-soup-10-75-oz-can-0-47-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ]
     },
@@ -2999,7 +2880,7 @@
       "published_at": "2026-12-26T17:15:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3037,7 +2918,7 @@
       "published_at": "2026-12-26T17:28:55+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3075,7 +2956,7 @@
       "published_at": "2026-12-26T17:52:57+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3113,7 +2994,7 @@
       "published_at": "2026-12-26T18:28:08+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3151,7 +3032,7 @@
       "published_at": "2026-12-26T18:58:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3189,7 +3070,7 @@
       "published_at": "2026-12-26T20:31:56+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3205,82 +3086,6 @@
         {
           "name": "Slickdeals（海外线报）",
           "url": "https://slickdeals.net/f/20590776-select-macy-s-stores-godiva-mint-dark-chocolate-bar-free-valid-12-26-12-27?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "089caca2ff524048",
-      "title": "FXFOUCS 50' x 5/8\" Heavy-Duty Kink-Resistant Garden Water Hose $20 + Free S&H w/ Prime",
-      "category": "shopping",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20590299-20-fs-prime-woot-50-ft-x-5-8-heavy-duty-kink-resistant-garden-water-hose?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20590299-20-fs-prime-woot-50-ft-x-5-8-heavy-duty-kink-resistant-garden-water-hose?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$20（线报标价）",
-      "original_price_text": null,
-      "price_value": 20.0,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T20:35:45+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20590299-20-fs-prime-woot-50-ft-x-5-8-heavy-duty-kink-resistant-garden-water-hose?utm_source=rss&utm_content=fp&utm_medium=RSS2"
-        }
-      ]
-    },
-    {
-      "id": "b04e29d8b3c16dee",
-      "title": "Redi Shade 48\" x 64\" Easy Lift Cordless Cellular Blackout Shade (Off-White) $10.65 + Free S&H on $35+",
-      "category": "ai",
-      "obtain": "paid",
-      "source": "Slickdeals（海外线报）",
-      "source_url": "https://slickdeals.net/f/20589783-48-x-64-redi-shade-easy-lift-trim-at-home-cordless-cellular-blackout-shade-off-white-10-66-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "url": "https://slickdeals.net/f/20589783-48-x-64-redi-shade-easy-lift-trim-at-home-cordless-cellular-blackout-shade-off-white-10-66-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "image": null,
-      "price_text": "$10.65（线报标价）",
-      "original_price_text": null,
-      "price_value": 10.65,
-      "currency": "USD",
-      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T21:09:06+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 55,
-      "tags": [
-        "Slickdeals"
-      ],
-      "sources": [
-        {
-          "name": "Slickdeals（海外线报）",
-          "url": "https://slickdeals.net/f/20589783-48-x-64-redi-shade-easy-lift-trim-at-home-cordless-cellular-blackout-shade-off-white-10-66-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ]
     },
@@ -3303,7 +3108,7 @@
       "published_at": "2026-12-26T21:13:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3341,7 +3146,7 @@
       "published_at": "2026-12-26T21:42:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3379,7 +3184,7 @@
       "published_at": "2026-12-26T22:13:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3417,7 +3222,7 @@
       "published_at": "2026-12-26T22:22:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3433,6 +3238,44 @@
         {
           "name": "Slickdeals（海外线报）",
           "url": "https://slickdeals.net/f/20554875-cursor-fitness-walking-pad-led-treadmill-w-2-16-incline-84-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "84bdae6304a2de40",
+      "title": "Lenovo IdeaPad Slim 3i: Core 7 350, 15.3\" 1200p 120Hz Touch, 16GB RAM, 256GB SSD $600 + Free S&H",
+      "category": "shopping",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20590974-599-99-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-laptop-core-7-processor-350-16gb-ram-256gb-ssd-backlit-keyboard-cosmic-blue?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20590974-599-99-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-laptop-core-7-processor-350-16gb-ram-256gb-ssd-backlit-keyboard-cosmic-blue?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$600（线报标价）",
+      "original_price_text": null,
+      "price_value": 600.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T22:33:00+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20590974-599-99-lenovo-ideapad-slim-3i-15-3-2k-touchscreen-laptop-core-7-processor-350-16gb-ram-256gb-ssd-backlit-keyboard-cosmic-blue?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ]
     },
@@ -3455,7 +3298,7 @@
       "published_at": "2026-12-26T22:41:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3493,7 +3336,7 @@
       "published_at": "2026-12-26T22:46:37+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3531,7 +3374,7 @@
       "published_at": "2026-12-26T22:47:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3569,7 +3412,7 @@
       "published_at": "2026-12-26T23:03:03+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3607,7 +3450,7 @@
       "published_at": "2026-12-26T23:03:19+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:29+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3623,6 +3466,272 @@
         {
           "name": "Slickdeals（海外线报）",
           "url": "https://slickdeals.net/f/20580777-6-pack-dntorx-heavy-duty-double-wall-coat-hooks-black-7-01-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "c7d9395ba27d039b",
+      "title": "Compustar 2-Way Remote Car Starter Kit w/ Smartphone Control $400 + Free S&H & Install",
+      "category": "shopping",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20590245-compustar-csx5305s-kit-2-way-remote-starter-3-000-ft-range-smartphone-control-dronemobile-installation-included-black-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20590245-compustar-csx5305s-kit-2-way-remote-starter-3-000-ft-range-smartphone-control-dronemobile-installation-included-black-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$400（线报标价）",
+      "original_price_text": null,
+      "price_value": 400.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:12:21+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20590245-compustar-csx5305s-kit-2-way-remote-starter-3-000-ft-range-smartphone-control-dronemobile-installation-included-black-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "5d557350b89e338a",
+      "title": "FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories (2 Colors) $76 + Free S&H",
+      "category": "ai",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20568117-funwater-10-8-inflatable-stand-up-paddle-board-w-accessories-various-75-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20568117-funwater-10-8-inflatable-stand-up-paddle-board-w-accessories-various-75-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$76（线报标价）",
+      "original_price_text": null,
+      "price_value": 76.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:14:08+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20568117-funwater-10-8-inflatable-stand-up-paddle-board-w-accessories-various-75-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "2998e4b76992b689",
+      "title": "Lefant M5 Pro Robot Self Emptying 23,000Pa Vacuum & Mop Combo $260 + Free S&H",
+      "category": "ai",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20586366-lefant-m5-pro-robot-vacuum-mop-combo-23000pa-lidar-120-day-self-emptying-auto-mop-washing-station-259-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20586366-lefant-m5-pro-robot-vacuum-mop-combo-23000pa-lidar-120-day-self-emptying-auto-mop-washing-station-259-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$260（线报标价）",
+      "original_price_text": null,
+      "price_value": 260.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:25:12+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20586366-lefant-m5-pro-robot-vacuum-mop-combo-23000pa-lidar-120-day-self-emptying-auto-mop-washing-station-259-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "bcf1262df619eadb",
+      "title": "120-Ct Bestpresso for Nespresso Original Coffee Pods (Variety Pack) $15.95 & More w/ S&S",
+      "category": "ai",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$15.95（线报标价）",
+      "original_price_text": null,
+      "price_value": 15.95,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:44:31+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "2f6e1a57c3113954",
+      "title": "22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink $160 + Free S&H",
+      "category": "ai",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$160（线报标价）",
+      "original_price_text": null,
+      "price_value": 160.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:51:35+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "9bb0abf0f4cfdc60",
+      "title": "Gillette/Venus Razor Holiday Gift Sets from $5 Free pickup ($10 minimum)",
+      "category": "shopping",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$5（线报标价）",
+      "original_price_text": null,
+      "price_value": 5.0,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:55:12+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2"
+        }
+      ]
+    },
+    {
+      "id": "3636ea9b3e5f8a9b",
+      "title": "Select Accts: 12-Pk 16-Oz C4 Performance Zero Sugar Energy Drinks (Various) from $13.40 w/ S&S",
+      "category": "shopping",
+      "obtain": "paid",
+      "source": "Slickdeals（海外线报）",
+      "source_url": "https://slickdeals.net/f/20563950-select-accts-12-pk-16-oz-c4-performance-zero-sugar-energy-drinks-various-from-13-40-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "url": "https://slickdeals.net/f/20563950-select-accts-12-pk-16-oz-c4-performance-zero-sugar-energy-drinks-various-from-13-40-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "image": null,
+      "price_text": "$13.40（线报标价）",
+      "original_price_text": null,
+      "price_value": 13.4,
+      "currency": "USD",
+      "baseline": "待核实：海外线报标价，未核对商家页面与转运/税费成本",
+      "verification": "unverified",
+      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
+      "published_at": "2026-12-26T23:59:10+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:06+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 55,
+      "tags": [
+        "Slickdeals"
+      ],
+      "sources": [
+        {
+          "name": "Slickdeals（海外线报）",
+          "url": "https://slickdeals.net/f/20563950-select-accts-12-pk-16-oz-c4-performance-zero-sugar-energy-drinks-various-from-13-40-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2"
         }
       ]
     },
@@ -3645,7 +3754,7 @@
       "published_at": "2026-11-24T15:30:05+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3683,7 +3792,7 @@
       "published_at": "2026-11-24T16:35:23+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3721,7 +3830,7 @@
       "published_at": "2026-11-25T13:44:59+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3759,7 +3868,7 @@
       "published_at": "2026-11-25T17:08:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3797,7 +3906,7 @@
       "published_at": "2026-11-27T05:17:48+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3835,7 +3944,7 @@
       "published_at": "2026-11-28T04:10:22+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3873,7 +3982,7 @@
       "published_at": "2026-11-29T02:02:53+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3911,7 +4020,7 @@
       "published_at": "2026-11-30T00:34:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3949,7 +4058,7 @@
       "published_at": "2026-12-03T18:08:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -3987,7 +4096,7 @@
       "published_at": "2026-12-05T10:36:08+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4025,7 +4134,7 @@
       "published_at": "2026-12-06T22:06:11+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4063,7 +4172,7 @@
       "published_at": "2026-12-09T23:53:01+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4101,7 +4210,7 @@
       "published_at": "2026-12-13T02:01:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4139,7 +4248,7 @@
       "published_at": "2026-12-13T03:05:24+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4177,7 +4286,7 @@
       "published_at": "2026-12-13T22:27:40+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4215,7 +4324,7 @@
       "published_at": "2026-12-15T02:03:38+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4253,7 +4362,7 @@
       "published_at": "2026-12-20T15:58:54+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4291,7 +4400,7 @@
       "published_at": "2026-12-24T01:33:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4329,7 +4438,7 @@
       "published_at": "2026-12-24T23:04:18+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4367,7 +4476,7 @@
       "published_at": "2026-12-25T11:30:58+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:09+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4405,7 +4514,7 @@
       "published_at": "2026-12-26T11:26:25+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:10+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4443,7 +4552,7 @@
       "published_at": "2026-12-26T15:26:01+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:33+08:00",
+      "collected_at": "2026-12-27T00:08:10+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4481,7 +4590,7 @@
       "published_at": "2026-12-26T21:54:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4519,7 +4628,7 @@
       "published_at": "2026-12-26T22:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4557,7 +4666,7 @@
       "published_at": "2026-12-26T22:05:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4595,7 +4704,7 @@
       "published_at": "2026-12-26T22:10:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4633,7 +4742,7 @@
       "published_at": "2026-12-26T22:15:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4671,7 +4780,7 @@
       "published_at": "2026-12-26T22:20:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4709,7 +4818,7 @@
       "published_at": "2026-12-26T22:25:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4747,7 +4856,7 @@
       "published_at": "2026-12-26T22:30:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4785,7 +4894,7 @@
       "published_at": "2026-12-26T22:35:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4823,7 +4932,7 @@
       "published_at": "2026-12-26T22:40:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4861,7 +4970,7 @@
       "published_at": "2026-12-26T22:45:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4899,7 +5008,7 @@
       "published_at": "2026-12-26T22:50:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4937,7 +5046,7 @@
       "published_at": "2026-12-26T22:55:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -4975,7 +5084,7 @@
       "published_at": "2026-12-26T23:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5013,7 +5122,7 @@
       "published_at": "2026-12-26T23:05:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:30+08:00",
+      "collected_at": "2026-12-27T00:08:06+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5051,7 +5160,7 @@
       "published_at": "2026-12-24T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:35+08:00",
+      "collected_at": "2026-12-27T00:08:12+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5089,7 +5198,7 @@
       "published_at": "2026-12-25T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:35+08:00",
+      "collected_at": "2026-12-27T00:08:12+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5127,7 +5236,7 @@
       "published_at": "2026-12-26T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:35+08:00",
+      "collected_at": "2026-12-27T00:08:12+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5165,7 +5274,7 @@
       "published_at": "2026-11-21T00:31:14+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5203,7 +5312,7 @@
       "published_at": "2026-11-27T10:53:51+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5241,7 +5350,7 @@
       "published_at": "2026-12-03T01:21:24+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5279,7 +5388,7 @@
       "published_at": "2026-12-07T14:28:44+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5317,7 +5426,7 @@
       "published_at": "2026-12-07T16:00:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:42+08:00",
+      "collected_at": "2026-12-27T00:08:19+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5355,7 +5464,7 @@
       "published_at": "2026-12-09T19:35:21+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5393,7 +5502,7 @@
       "published_at": "2026-12-10T00:29:46+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5431,7 +5540,7 @@
       "published_at": "2026-12-10T09:43:42+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5469,7 +5578,7 @@
       "published_at": "2026-12-10T10:14:42+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5507,7 +5616,7 @@
       "published_at": "2026-12-10T12:15:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5545,7 +5654,7 @@
       "published_at": "2026-12-22T11:56:10+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:07+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5583,7 +5692,7 @@
       "published_at": "2026-12-25T16:00:06+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5621,7 +5730,7 @@
       "published_at": "2026-12-25T16:00:20+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5659,7 +5768,7 @@
       "published_at": "2026-12-25T16:00:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5697,7 +5806,7 @@
       "published_at": "2026-12-25T16:00:53+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5735,7 +5844,7 @@
       "published_at": "2026-12-25T16:01:00+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5773,7 +5882,7 @@
       "published_at": "2026-12-26T16:00:17+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5815,7 +5924,7 @@
       "published_at": "2026-12-26T16:00:22+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5853,7 +5962,7 @@
       "published_at": "2026-12-26T16:00:28+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5891,7 +6000,7 @@
       "published_at": "2026-12-26T16:00:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:14+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5929,7 +6038,7 @@
       "published_at": "2026-12-25T17:51:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:34+08:00",
+      "collected_at": "2026-12-27T00:08:11+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -5967,7 +6076,7 @@
       "published_at": "2026-11-20T01:48:20+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6005,7 +6114,7 @@
       "published_at": "2026-11-22T22:52:41+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6043,7 +6152,7 @@
       "published_at": "2026-11-26T01:23:39+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6081,7 +6190,7 @@
       "published_at": "2026-11-30T13:40:15+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6119,7 +6228,7 @@
       "published_at": "2026-12-04T06:32:54+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6157,7 +6266,7 @@
       "published_at": "2026-12-13T21:53:16+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6195,7 +6304,7 @@
       "published_at": "2026-12-22T22:23:34+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6233,7 +6342,7 @@
       "published_at": "2026-12-23T18:11:26+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6271,7 +6380,7 @@
       "published_at": "2026-12-26T01:16:35+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6309,7 +6418,7 @@
       "published_at": "2026-12-26T03:00:04+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:37+08:00",
+      "collected_at": "2026-12-27T00:08:15+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6329,13 +6438,13 @@
       ]
     },
     {
-      "id": "91853fe519835eff",
-      "title": "做了一个有趣的玩意，把市面上的小🐔交易汇总到了一起",
+      "id": "87f293a65403d80e",
+      "title": "圣诞过去了，期待一下元旦",
       "category": "software",
       "obtain": "conditional",
       "source": "NodeSeek（社区线报）",
-      "source_url": "https://www.nodeseek.com/post-1159538-1",
-      "url": "https://www.nodeseek.com/post-1159538-1",
+      "source_url": "https://www.nodeseek.com/post-1159582-1",
+      "url": "https://www.nodeseek.com/post-1159582-1",
       "image": null,
       "price_text": "见原文",
       "original_price_text": null,
@@ -6344,10 +6453,10 @@
       "baseline": "待核实：线报源，未核对商家或官方页面",
       "verification": "unverified",
       "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T23:41:15+08:00",
+      "published_at": "2026-12-27T00:05:54+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:08+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -6362,615 +6471,7 @@
       "sources": [
         {
           "name": "NodeSeek（社区线报）",
-          "url": "https://www.nodeseek.com/post-1159538-1"
-        }
-      ]
-    },
-    {
-      "id": "aa68dd3c97a11dc6",
-      "title": "拼了这么多google车，第一次遇到，拼车到了最后一天，号被别人拿去跑台子了，神了",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "NodeSeek（社区线报）",
-      "source_url": "https://www.nodeseek.com/post-1159539-1",
-      "url": "https://www.nodeseek.com/post-1159539-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T23:44:20+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 40,
-      "tags": [
-        "NodeSeek"
-      ],
-      "sources": [
-        {
-          "name": "NodeSeek（社区线报）",
-          "url": "https://www.nodeseek.com/post-1159539-1"
-        }
-      ]
-    },
-    {
-      "id": "c18e1a7af74f76a2",
-      "title": "NS抽奖TG提醒",
-      "category": "software",
-      "obtain": "lottery",
-      "source": "NodeSeek（社区线报）",
-      "source_url": "https://www.nodeseek.com/post-1159549-1",
-      "url": "https://www.nodeseek.com/post-1159549-1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：线报源，未核对商家或官方页面",
-      "verification": "unverified",
-      "verification_note": "待核实：线报源，行动前请打开原文并到商家/官方页面核对价格、库存与截止时间。",
-      "published_at": "2026-12-26T23:50:28+08:00",
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 40,
-      "tags": [
-        "NodeSeek"
-      ],
-      "sources": [
-        {
-          "name": "NodeSeek（社区线报）",
-          "url": "https://www.nodeseek.com/post-1159549-1"
-        }
-      ]
-    },
-    {
-      "id": "f9fe8cd7614d8786",
-      "title": "Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 [接入简单 使用方便]",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267874#reply0",
-      "url": "https://www.v2ex.com/t/1267874#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267874#reply0"
-        }
-      ]
-    },
-    {
-      "id": "7e6cb0b6dd5e7401",
-      "title": "Codex / ChatGPT 预防降智本地客户端（Mac / Win）｜实测有效保满血｜50/月",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267863#reply0",
-      "url": "https://www.v2ex.com/t/1267863#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267863#reply0"
-        }
-      ]
-    },
-    {
-      "id": "da95878fc24cfc71",
-      "title": "0.006 一张的 gpt-image 生图大家需要吗",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267861#reply10",
-      "url": "https://www.v2ex.com/t/1267861#reply10",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267861#reply10"
-        }
-      ]
-    },
-    {
-      "id": "55c31b97ead7191f",
-      "title": "9key.ai 新站上线：欢迎 API 需求方与上游商家入驻，注册即送 [1000 万 Token]",
-      "category": "ai",
-      "obtain": "promo",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267858#reply0",
-      "url": "https://www.v2ex.com/t/1267858#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267858#reply0"
-        }
-      ]
-    },
-    {
-      "id": "4192658e8513b216",
-      "title": "做 Videodance 这半年：从自己剪素材到搭了个 Unlimited 视频图片工作台",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267842#reply0",
-      "url": "https://www.v2ex.com/t/1267842#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267842#reply0"
-        }
-      ]
-    },
-    {
-      "id": "5efc060645b506ec",
-      "title": "阿里云国际对象存储 OSS 与 CDN 海外加速配置 24 小时自助开户充值续费",
-      "category": "bank",
-      "obtain": "paid",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267838#reply0",
-      "url": "https://www.v2ex.com/t/1267838#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267838#reply0"
-        }
-      ]
-    },
-    {
-      "id": "4022d87633a2f826",
-      "title": "LLMlux 电脑版：让 AI 在你的电脑上直接干活（求反馈）",
-      "category": "ai",
-      "obtain": "trial",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267819#reply0",
-      "url": "https://www.v2ex.com/t/1267819#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267819#reply0"
-        }
-      ]
-    },
-    {
-      "id": "ac63a6e9dd12cfc5",
-      "title": "做了个 mac 桌面小小猫的应用，希望大家喜欢",
-      "category": "software",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267811#reply0",
-      "url": "https://www.v2ex.com/t/1267811#reply0",
-      "image": "https://i.imgur.com/BmUaPpo.png",
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267811#reply0"
-        }
-      ]
-    },
-    {
-      "id": "0f9c346c960db7bf",
-      "title": "GitLike 正式上线独立域名 gitlike.app：实时聚合 X 中文圈热门 GitHub 开源项目（已收录 2,200+）",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267810#reply2",
-      "url": "https://www.v2ex.com/t/1267810#reply2",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267810#reply2"
-        }
-      ]
-    },
-    {
-      "id": "62fdfdfb88a675dd",
-      "title": "GPT plus139 月",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267795#reply0",
-      "url": "https://www.v2ex.com/t/1267795#reply0",
-      "image": "https://i.imgur.com/M76Ifeu.png",
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267795#reply0"
-        }
-      ]
-    },
-    {
-      "id": "d6148746a6c49ce6",
-      "title": "opus5.6 看来翻不起多大浪， 6.3astra 这把稳了",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267786#reply7",
-      "url": "https://www.v2ex.com/t/1267786#reply7",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267786#reply7"
-        }
-      ]
-    },
-    {
-      "id": "f870222c9bdaa792",
-      "title": "[AIask]gemini-4-neon 和 gemini-helium，倍率：0.05x，限时活动",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267777#reply16",
-      "url": "https://www.v2ex.com/t/1267777#reply16",
-      "image": "https://s1.tuoguanyun.cn/autoupload/fr/NeoQpzDcF866t15hyiwtUBjpgt9AlrzcPT3zGquGTzOyl5f0KlZfm6UsKj-HyTuv/20261226/xtEi/1980X678/a.png",
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267777#reply16"
-        }
-      ]
-    },
-    {
-      "id": "9e037955b657e7fd",
-      "title": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！",
-      "category": "ai",
-      "obtain": "trial",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267732#reply0",
-      "url": "https://www.v2ex.com/t/1267732#reply0",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267732#reply0"
-        }
-      ]
-    },
-    {
-      "id": "ac072608101c307c",
-      "title": "[开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
-      "category": "ai",
-      "obtain": "conditional",
-      "source": "V2EX 推广（社区线报）",
-      "source_url": "https://www.v2ex.com/t/1267707#reply1",
-      "url": "https://www.v2ex.com/t/1267707#reply1",
-      "image": null,
-      "price_text": "见原文",
-      "original_price_text": null,
-      "price_value": null,
-      "currency": null,
-      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
-      "verification": "unverified",
-      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
-      "starts_at": null,
-      "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
-      "conditions": {
-        "need_bundle": null,
-        "need_membership": null,
-        "need_payment": null,
-        "note": "条件见原文"
-      },
-      "coupon": null,
-      "quality": 35,
-      "tags": [
-        "V2EX 推广"
-      ],
-      "sources": [
-        {
-          "name": "V2EX 推广（社区线报）",
-          "url": "https://www.v2ex.com/t/1267707#reply1"
+          "url": "https://www.nodeseek.com/post-1159582-1"
         }
       ]
     },
@@ -6990,10 +6491,10 @@
       "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
       "verification": "unverified",
       "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
-      "published_at": null,
+      "published_at": "2026-12-25T22:30:21+08:00",
       "starts_at": null,
       "expires_at": null,
-      "collected_at": "2026-12-26T23:56:31+08:00",
+      "collected_at": "2026-12-27T00:08:08+08:00",
       "conditions": {
         "need_bundle": null,
         "need_membership": null,
@@ -7011,9 +6512,546 @@
           "url": "https://www.v2ex.com/t/1267703#reply0"
         }
       ]
+    },
+    {
+      "id": "ac072608101c307c",
+      "title": "[开源] kiro 掉 claude 模型 改了几天的 Kiro 反代，多号连跑 30 多小时没掉，缓存 90%或者自定义",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267707#reply1",
+      "url": "https://www.v2ex.com/t/1267707#reply1",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-25T22:50:14+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267707#reply1"
+        }
+      ]
+    },
+    {
+      "id": "9e037955b657e7fd",
+      "title": "智友社上新啦：Business 稳定特殊渠道独享月卡成品号 2（成员号，支持反代，购买 24 小时内非禁止网络账号问题可免费更换一次），价格 68.88，欢迎您的试用反馈！",
+      "category": "ai",
+      "obtain": "trial",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267732#reply0",
+      "url": "https://www.v2ex.com/t/1267732#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T09:35:15+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267732#reply0"
+        }
+      ]
+    },
+    {
+      "id": "f870222c9bdaa792",
+      "title": "[AIask]gemini-4-neon 和 gemini-helium，倍率：0.05x，限时活动",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267777#reply16",
+      "url": "https://www.v2ex.com/t/1267777#reply16",
+      "image": "https://s1.tuoguanyun.cn/autoupload/fr/NeoQpzDcF866t15hyiwtUBjpgt9AlrzcPT3zGquGTzOyl5f0KlZfm6UsKj-HyTuv/20261226/xtEi/1980X678/a.png",
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T14:00:30+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267777#reply16"
+        }
+      ]
+    },
+    {
+      "id": "d6148746a6c49ce6",
+      "title": "opus5.6 看来翻不起多大浪， 6.3astra 这把稳了",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267786#reply7",
+      "url": "https://www.v2ex.com/t/1267786#reply7",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T14:38:45+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267786#reply7"
+        }
+      ]
+    },
+    {
+      "id": "62fdfdfb88a675dd",
+      "title": "GPT plus139 月",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267795#reply0",
+      "url": "https://www.v2ex.com/t/1267795#reply0",
+      "image": "https://i.imgur.com/M76Ifeu.png",
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T15:21:09+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267795#reply0"
+        }
+      ]
+    },
+    {
+      "id": "0f9c346c960db7bf",
+      "title": "GitLike 正式上线独立域名 gitlike.app：实时聚合 X 中文圈热门 GitHub 开源项目（已收录 2,200+）",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267810#reply2",
+      "url": "https://www.v2ex.com/t/1267810#reply2",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T17:36:59+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267810#reply2"
+        }
+      ]
+    },
+    {
+      "id": "ac63a6e9dd12cfc5",
+      "title": "做了个 mac 桌面小小猫的应用，希望大家喜欢",
+      "category": "software",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267811#reply0",
+      "url": "https://www.v2ex.com/t/1267811#reply0",
+      "image": "https://i.imgur.com/BmUaPpo.png",
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T17:44:12+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267811#reply0"
+        }
+      ]
+    },
+    {
+      "id": "4022d87633a2f826",
+      "title": "LLMlux 电脑版：让 AI 在你的电脑上直接干活（求反馈）",
+      "category": "ai",
+      "obtain": "trial",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267819#reply0",
+      "url": "https://www.v2ex.com/t/1267819#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T18:38:02+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267819#reply0"
+        }
+      ]
+    },
+    {
+      "id": "5efc060645b506ec",
+      "title": "阿里云国际对象存储 OSS 与 CDN 海外加速配置 24 小时自助开户充值续费",
+      "category": "bank",
+      "obtain": "paid",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267838#reply0",
+      "url": "https://www.v2ex.com/t/1267838#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T19:46:19+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267838#reply0"
+        }
+      ]
+    },
+    {
+      "id": "4192658e8513b216",
+      "title": "做 Videodance 这半年：从自己剪素材到搭了个 Unlimited 视频图片工作台",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267842#reply0",
+      "url": "https://www.v2ex.com/t/1267842#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T20:27:47+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267842#reply0"
+        }
+      ]
+    },
+    {
+      "id": "55c31b97ead7191f",
+      "title": "9key.ai 新站上线：欢迎 API 需求方与上游商家入驻，注册即送 [1000 万 Token]",
+      "category": "ai",
+      "obtain": "promo",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267858#reply0",
+      "url": "https://www.v2ex.com/t/1267858#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T22:12:16+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267858#reply0"
+        }
+      ]
+    },
+    {
+      "id": "e4400e248cc9ff4c",
+      "title": "0.006 一张的 gpt-image 生图大家需要吗",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267861#reply11",
+      "url": "https://www.v2ex.com/t/1267861#reply11",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T22:18:10+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267861#reply11"
+        }
+      ]
+    },
+    {
+      "id": "7e6cb0b6dd5e7401",
+      "title": "Codex / ChatGPT 预防降智本地客户端（Mac / Win）｜实测有效保满血｜50/月",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267863#reply0",
+      "url": "https://www.v2ex.com/t/1267863#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T22:20:09+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267863#reply0"
+        }
+      ]
+    },
+    {
+      "id": "f9fe8cd7614d8786",
+      "title": "Ai 模型最低至 4 折 阿里腾讯华为火山国内站 7 折 阿里国际/GCP 可至 65 折 AWS 新号 65 折/老号无需迁移 85 折 腾讯国际 55 折 [接入简单 使用方便]",
+      "category": "ai",
+      "obtain": "conditional",
+      "source": "V2EX 推广（社区线报）",
+      "source_url": "https://www.v2ex.com/t/1267874#reply0",
+      "url": "https://www.v2ex.com/t/1267874#reply0",
+      "image": null,
+      "price_text": "见原文",
+      "original_price_text": null,
+      "price_value": null,
+      "currency": null,
+      "baseline": "待核实：推广帖，商家自荐，价格与额度口径未核对",
+      "verification": "unverified",
+      "verification_note": "待核实：推广帖多为商家自荐（含中转/公益站类），注册送/邀请送/签到额度分开看，不把理论上限当到账，付款前务必核对。",
+      "published_at": "2026-12-26T23:34:07+08:00",
+      "starts_at": null,
+      "expires_at": null,
+      "collected_at": "2026-12-27T00:08:08+08:00",
+      "conditions": {
+        "need_bundle": null,
+        "need_membership": null,
+        "need_payment": null,
+        "note": "条件见原文"
+      },
+      "coupon": null,
+      "quality": 35,
+      "tags": [
+        "V2EX 推广"
+      ],
+      "sources": [
+        {
+          "name": "V2EX 推广（社区线报）",
+          "url": "https://www.v2ex.com/t/1267874#reply0"
+        }
+      ]
     }
   ],
-  "picks": [],
+  "picks": [
+    {
+      "id": "de53a51934dd18fb",
+      "reason": "官方源已核实、直接免费、12 小时内新开领（评分 100）"
+    }
+  ],
   "entry_cards": [
     {
       "category": "shopping",
@@ -7214,6 +7252,96 @@
       "title": "IVPN · 官方定价",
       "url": "https://www.ivpn.net/en/pricing/",
       "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-codex-pricing",
+      "note": "官方定价页：各套餐价格、Codex 用量限额（5 小时窗口/每周限额等）以官方页面为准，价格和限额经常调整，下单前以页面实时信息核对。",
+      "obtain": "paid",
+      "source": "OpenAI（官方入口）",
+      "title": "Codex / ChatGPT · 官方定价与限额",
+      "url": "https://developers.openai.com/codex/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-openai-api-pricing",
+      "note": "官方 API 定价页：模型单价、批量/缓存折扣以官方为准。免费额度活动以官方公告为准，不轻信第三方代充。",
+      "obtain": "paid",
+      "source": "OpenAI（官方入口）",
+      "title": "OpenAI API · 官方定价",
+      "url": "https://openai.com/api/pricing/",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-codex-usage",
+      "note": "官方用量页（需登录自己的 ChatGPT 账号）：查看自己的剩余额度和重置时间。重置规则以官方定价/帮助页为准，本站不提供个人倒计时，也不要把账号借给第三方查额度。",
+      "obtain": "conditional",
+      "source": "OpenAI（官方入口）",
+      "title": "Codex · 限额与额度重置（登录查看）",
+      "url": "https://chatgpt.com/codex/settings/usage",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-pricing",
+      "note": "官方订阅页：Google AI Plus/Pro/Ultra 价格与权益以官方为准，不同地区价格不同；学生优惠等活动以官方公告为准。",
+      "obtain": "paid",
+      "source": "Google（官方入口）",
+      "title": "Google AI / Gemini · 官方订阅定价",
+      "url": "https://gemini.google/subscriptions/",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-api-pricing",
+      "note": "官方 API 定价页：免费层与付费层单价、限速以官方为准。",
+      "obtain": "paid",
+      "source": "Google（官方入口）",
+      "title": "Gemini API · 官方定价",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-gemini-limits",
+      "note": "官方限额说明：各套餐用量限额与刷新/重置规则以官方页面为准；自己的剩余额度与重置时间在 Gemini 设置的用量页查看，本站不伪造倒计时。",
+      "obtain": "conditional",
+      "source": "Google（官方入口）",
+      "title": "Gemini · 官方限额与重置说明",
+      "url": "https://support.google.com/gemini/answer/16275805?hl=en",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-pricing",
+      "note": "官方定价页：Free/Pro/Max 等套餐价格与权益以官方为准，谨防仿冒站和第三方代充。",
+      "obtain": "paid",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude · 官方定价",
+      "url": "https://claude.com/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-api-pricing",
+      "note": "官方 API 定价文档：模型单价、批量/缓存折扣以官方为准。",
+      "obtain": "paid",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude API · 官方定价",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "verification": "verified"
+    },
+    {
+      "category": "ai",
+      "id": "entry-claude-limits",
+      "note": "官方限额说明：5 小时会话限额、每周限额与重置规则以官方页面为准；自己的下次重置时间在 Claude 设置的用量页查看，本站不伪造倒计时。",
+      "obtain": "conditional",
+      "source": "Anthropic（官方入口）",
+      "title": "Claude · 官方限额与重置说明",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+      "verification": "verified"
     }
   ],
   "sources": [
@@ -7221,131 +7349,131 @@
       "id": "epic",
       "name": "Epic Games Store（官方）",
       "url": "https://store.epicgames.com/zh-CN/free-games",
-      "cadence": "官方接口，约每 6 小时刷新",
+      "cadence": "官方接口，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
-      "count": 3,
-      "last_attempt_at": "2026-12-26T23:56:25+08:00",
-      "last_success_at": "2026-12-26T23:56:26+08:00",
-      "message": "抓取成功 3 条"
+      "count": 2,
+      "last_attempt_at": "2026-12-27T00:08:01+08:00",
+      "last_success_at": "2026-12-27T00:08:02+08:00",
+      "message": "抓取成功 2 条"
     },
     {
       "id": "steam",
       "name": "Steam 商店特惠（官方）",
       "url": "https://store.steampowered.com/specials",
-      "cadence": "官方接口，约每 6 小时刷新",
+      "cadence": "官方接口，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:56:26+08:00",
-      "last_success_at": "2026-12-26T23:56:26+08:00",
+      "last_attempt_at": "2026-12-27T00:08:02+08:00",
+      "last_success_at": "2026-12-27T00:08:02+08:00",
       "message": "抓取成功 10 条"
     },
     {
       "id": "openrouter",
       "name": "OpenRouter 免费模型（官方接口）",
       "url": "https://openrouter.ai/models",
-      "cadence": "官方接口，约每 6 小时刷新",
+      "cadence": "官方接口，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 6,
-      "last_attempt_at": "2026-12-26T23:56:26+08:00",
-      "last_success_at": "2026-12-26T23:56:27+08:00",
+      "last_attempt_at": "2026-12-27T00:08:02+08:00",
+      "last_success_at": "2026-12-27T00:08:03+08:00",
       "message": "抓取成功 6 条"
     },
     {
       "id": "gamerpower",
       "name": "GamerPower（聚合线报）",
       "url": "https://www.gamerpower.com/",
-      "cadence": "聚合接口，约每 6 小时刷新",
+      "cadence": "聚合接口，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 25,
-      "last_attempt_at": "2026-12-26T23:56:27+08:00",
-      "last_success_at": "2026-12-26T23:56:28+08:00",
+      "last_attempt_at": "2026-12-27T00:08:03+08:00",
+      "last_success_at": "2026-12-27T00:08:04+08:00",
       "message": "抓取成功 25 条"
     },
     {
       "id": "lootscraper",
       "name": "LootScraper 多平台限免（聚合 RSS）",
       "url": "https://feed.eikowagenknecht.com/lootscraper.xml",
-      "cadence": "聚合 RSS，约每 6 小时刷新",
+      "cadence": "聚合 RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 20,
-      "last_attempt_at": "2026-12-26T23:56:28+08:00",
-      "last_success_at": "2026-12-26T23:56:29+08:00",
+      "last_attempt_at": "2026-12-27T00:08:04+08:00",
+      "last_success_at": "2026-12-27T00:08:05+08:00",
       "message": "抓取成功 20 条"
     },
     {
       "id": "slickdeals",
       "name": "Slickdeals 海外好价（线报 RSS）",
       "url": "https://slickdeals.net/",
-      "cadence": "RSS，约每 6 小时刷新",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 25,
-      "last_attempt_at": "2026-12-26T23:56:29+08:00",
-      "last_success_at": "2026-12-26T23:56:29+08:00",
+      "last_attempt_at": "2026-12-27T00:08:05+08:00",
+      "last_success_at": "2026-12-27T00:08:06+08:00",
       "message": "抓取成功 25 条"
     },
     {
       "id": "bensbargains",
       "name": "Ben's Bargains 海外好价（线报 RSS）",
       "url": "https://bensbargains.com/",
-      "cadence": "RSS，约每 6 小时刷新",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 15,
-      "last_attempt_at": "2026-12-26T23:56:29+08:00",
-      "last_success_at": "2026-12-26T23:56:30+08:00",
+      "last_attempt_at": "2026-12-27T00:08:06+08:00",
+      "last_success_at": "2026-12-27T00:08:06+08:00",
       "message": "抓取成功 15 条"
     },
     {
       "id": "v2ex",
       "name": "V2EX 优惠信息（社区线报）",
       "url": "https://www.v2ex.com/go/deals",
-      "cadence": "社区节点，一天一到两次",
+      "cadence": "社区节点，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:56:30+08:00",
-      "last_success_at": "2026-12-26T23:56:31+08:00",
+      "last_attempt_at": "2026-12-27T00:08:06+08:00",
+      "last_success_at": "2026-12-27T00:08:07+08:00",
       "message": "抓取成功 10 条"
     },
     {
       "id": "v2ex-promo",
       "name": "V2EX 推广（社区线报）",
       "url": "https://www.v2ex.com/go/promotions",
-      "cadence": "社区 Atom，一天一到两次",
+      "cadence": "社区 Atom，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 15,
-      "last_attempt_at": "2026-12-26T23:56:31+08:00",
-      "last_success_at": "2026-12-26T23:56:31+08:00",
+      "last_attempt_at": "2026-12-27T00:08:07+08:00",
+      "last_success_at": "2026-12-27T00:08:08+08:00",
       "message": "抓取成功 15 条"
     },
     {
       "id": "nodeseek",
       "name": "NodeSeek（社区线报）",
       "url": "https://www.nodeseek.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
-      "count": 3,
-      "last_attempt_at": "2026-12-26T23:56:31+08:00",
-      "last_success_at": "2026-12-26T23:56:31+08:00",
-      "message": "抓取成功 3 条"
+      "count": 1,
+      "last_attempt_at": "2026-12-27T00:08:08+08:00",
+      "last_success_at": "2026-12-27T00:08:08+08:00",
+      "message": "抓取成功 1 条"
     },
     {
       "id": "linuxdo",
       "name": "LINUX DO 福利羊毛（社区线报）",
       "url": "https://linux.do/c/welfare/36",
-      "cadence": "经 Jina Reader 转发，一天一到两次",
+      "cadence": "经 Jina Reader 转发，每天早上 8 点刷新",
       "ok": false,
       "blocked": true,
       "count": 0,
-      "last_attempt_at": "2026-12-26T23:56:31+08:00",
+      "last_attempt_at": "2026-12-27T00:08:08+08:00",
       "last_success_at": null,
       "message": "抓取失败：HTTP 401（疑似被拦/限流），本轮无数据不等于无好价"
     },
@@ -7353,138 +7481,186 @@
       "id": "iplaysoft",
       "name": "异次元软件世界（线报 RSS）",
       "url": "https://www.iplaysoft.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 20,
-      "last_attempt_at": "2026-12-26T23:56:32+08:00",
-      "last_success_at": "2026-12-26T23:56:33+08:00",
+      "last_attempt_at": "2026-12-27T00:08:08+08:00",
+      "last_success_at": "2026-12-27T00:08:09+08:00",
       "message": "抓取成功 20 条"
     },
     {
       "id": "appinn",
       "name": "小众软件（线报 RSS）",
       "url": "https://www.appinn.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 2,
-      "last_attempt_at": "2026-12-26T23:56:33+08:00",
-      "last_success_at": "2026-12-26T23:56:33+08:00",
+      "last_attempt_at": "2026-12-27T00:08:09+08:00",
+      "last_success_at": "2026-12-27T00:08:10+08:00",
       "message": "抓取成功 2 条"
     },
     {
       "id": "ghxi",
       "name": "果核剥壳（线报 RSS）",
       "url": "https://www.ghxi.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 1,
-      "last_attempt_at": "2026-12-26T23:56:33+08:00",
-      "last_success_at": "2026-12-26T23:56:34+08:00",
+      "last_attempt_at": "2026-12-27T00:08:10+08:00",
+      "last_success_at": "2026-12-27T00:08:11+08:00",
       "message": "抓取成功 1 条"
     },
     {
       "id": "gotd",
       "name": "Giveaway of the Day 软件限免（线报 RSS）",
       "url": "https://www.giveawayoftheday.com/",
-      "cadence": "RSS，约每 6 小时刷新",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 3,
-      "last_attempt_at": "2026-12-26T23:56:34+08:00",
-      "last_success_at": "2026-12-26T23:56:35+08:00",
+      "last_attempt_at": "2026-12-27T00:08:11+08:00",
+      "last_success_at": "2026-12-27T00:08:12+08:00",
       "message": "抓取成功 3 条"
     },
     {
       "id": "sharewareonsale",
       "name": "SharewareOnSale 软件优惠（线报 RSS）",
       "url": "https://sharewareonsale.com/",
-      "cadence": "RSS，约每 6 小时刷新",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:56:35+08:00",
-      "last_success_at": "2026-12-26T23:56:37+08:00",
+      "last_attempt_at": "2026-12-27T00:08:12+08:00",
+      "last_success_at": "2026-12-27T00:08:14+08:00",
       "message": "抓取成功 10 条"
     },
     {
       "id": "lowendtalk",
       "name": "LowEndTalk VPS 优惠（线报 RSS）",
       "url": "https://lowendtalk.com/categories/offers",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 10,
-      "last_attempt_at": "2026-12-26T23:56:37+08:00",
-      "last_success_at": "2026-12-26T23:56:37+08:00",
+      "last_attempt_at": "2026-12-27T00:08:14+08:00",
+      "last_success_at": "2026-12-27T00:08:15+08:00",
       "message": "抓取成功 10 条"
     },
     {
       "id": "keylol",
       "name": "其乐 Keylol 游戏折扣（社区 RSS）",
       "url": "https://keylol.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 0,
-      "last_attempt_at": "2026-12-26T23:56:37+08:00",
-      "last_success_at": "2026-12-26T23:56:38+08:00",
+      "last_attempt_at": "2026-12-27T00:08:15+08:00",
+      "last_success_at": "2026-12-27T00:08:15+08:00",
       "message": "抓取成功 0 条"
     },
     {
       "id": "slickdeals-vpn",
       "name": "Slickdeals VPN 好价（线报 RSS）",
       "url": "https://slickdeals.net/",
-      "cadence": "RSS，约每 6 小时刷新",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 8,
-      "last_attempt_at": "2026-12-26T23:56:38+08:00",
-      "last_success_at": "2026-12-26T23:56:39+08:00",
+      "last_attempt_at": "2026-12-27T00:08:15+08:00",
+      "last_success_at": "2026-12-27T00:08:17+08:00",
       "message": "抓取成功 8 条"
     },
     {
       "id": "stacksocial-vpn",
       "name": "StackSocial VPN 优惠（线报 RSS）",
       "url": "https://www.stacksocial.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 1,
-      "last_attempt_at": "2026-12-26T23:56:39+08:00",
-      "last_success_at": "2026-12-26T23:56:42+08:00",
+      "last_attempt_at": "2026-12-27T00:08:17+08:00",
+      "last_success_at": "2026-12-27T00:08:19+08:00",
       "message": "抓取成功 1 条"
     },
     {
       "id": "lowendbox-vpn",
       "name": "LowEndBox VPN/VPS 优惠（线报 RSS）",
       "url": "https://lowendbox.com/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": true,
       "blocked": false,
       "count": 0,
-      "last_attempt_at": "2026-12-26T23:56:42+08:00",
-      "last_success_at": "2026-12-26T23:56:43+08:00",
+      "last_attempt_at": "2026-12-27T00:08:19+08:00",
+      "last_success_at": "2026-12-27T00:08:20+08:00",
       "message": "抓取成功 0 条"
     },
     {
       "id": "reddit-vpndeals",
       "name": "Reddit r/VPNDeals（社区线报）",
       "url": "https://www.reddit.com/r/VPNDeals/",
-      "cadence": "RSS，一天一到两次",
+      "cadence": "RSS，每天早上 8 点刷新",
       "ok": false,
       "blocked": false,
       "count": 0,
-      "last_attempt_at": "2026-12-26T23:56:43+08:00",
+      "last_attempt_at": "2026-12-27T00:08:20+08:00",
       "last_success_at": null,
       "message": "抓取失败：HTTP 404（接口异常），本轮无数据不等于无好价"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI 官方博客（价格/额度公告）",
+      "url": "https://openai.com/news/",
+      "cadence": "官方 RSS，每天早上 8 点刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 1,
+      "last_attempt_at": "2026-12-27T00:08:20+08:00",
+      "last_success_at": "2026-12-27T00:08:22+08:00",
+      "message": "抓取成功 1 条"
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI 官方博客（价格/额度公告）",
+      "url": "https://blog.google/technology/ai/",
+      "cadence": "官方 RSS，每天早上 8 点刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 1,
+      "last_attempt_at": "2026-12-27T00:08:22+08:00",
+      "last_success_at": "2026-12-27T00:08:23+08:00",
+      "message": "抓取成功 1 条"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "DeepMind 官方博客（价格/额度公告）",
+      "url": "https://deepmind.google/blog/",
+      "cadence": "官方 RSS，每天早上 8 点刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 0,
+      "last_attempt_at": "2026-12-27T00:08:23+08:00",
+      "last_success_at": "2026-12-27T00:08:24+08:00",
+      "message": "抓取成功 0 条"
+    },
+    {
+      "id": "claude-blog",
+      "name": "Claude 官方博客（价格/额度公告）",
+      "url": "https://claude.com/blog",
+      "cadence": "官方 RSS，每天早上 8 点刷新",
+      "ok": true,
+      "blocked": false,
+      "count": 2,
+      "last_attempt_at": "2026-12-27T00:08:24+08:00",
+      "last_success_at": "2026-12-27T00:08:25+08:00",
+      "message": "抓取成功 2 条"
     }
   ],
   "stats": {
-    "total": 183,
-    "expired_dropped": 1,
-    "picks": 0
+    "total": 184,
+    "expired_dropped": 2,
+    "picks": 1
   }
 }
