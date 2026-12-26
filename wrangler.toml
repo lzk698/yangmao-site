@@ -1,0 +1,6 @@
+# Cloudflare Pages 配置（可选）。
+# 也可以直接在 Cloudflare 控制台连接 Git 仓库部署，无需此文件。
+# 用 Wrangler 手动部署：npx wrangler pages deploy . --project-name yangmao-site
+name = "yangmao-site"
+compatibility_date = "2026-12-26"
+pages_build_output_dir = "."

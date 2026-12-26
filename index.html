@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>薅羊毛信息站 · 真福利 / 好价 / AI额度 / 游戏限免 / 银行话费</title>
+<meta name="description" content="综合版薅羊毛信息站：真福利精选、购物好价、AI额度、游戏限免、银行话费、软件会员。双轴分类、核验标注、去重合并，只读聚合公开线报。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐑</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🐑</span>
+      <div>
+        <h1>薅羊毛信息站</h1>
+        <p class="tagline">真福利和推广抽奖分开标 · 每条可溯源 · 只读不下单</p>
+      </div>
+    </div>
+    <div class="meta" id="meta">正在加载数据…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="overview" id="overview" aria-label="今日概览"></section>
+
+  <section class="panel picks-panel" aria-label="今日精选">
+    <div class="panel-head">
+      <h2>⭐ 今日精选</h2>
+      <span class="hint">五道闸：门槛 → 12 小时新鲜度 → 同款合并 → 打分排序 → 最多 3 条</span>
+    </div>
+    <div id="picks" class="cards"></div>
+  </section>
+
+  <nav class="tabs" id="tabs" aria-label="频道"></nav>
+
+  <section class="toolbar panel" aria-label="筛选与订阅">
+    <div class="toolbar-row">
+      <input id="search" type="search" placeholder="搜索标题、来源、标签…" aria-label="搜索">
+      <select id="obtainFilter" aria-label="获取方式筛选">
+        <option value="">全部获取方式</option>
+        <option value="free">直接免费</option>
+        <option value="conditional">有条件</option>
+        <option value="lottery">抽奖</option>
+        <option value="trial">试用</option>
+        <option value="promo">推广</option>
+        <option value="paid">付费</option>
+      </select>
+      <label class="check"><input type="checkbox" id="onlyVerified"> 只看已核实</label>
+      <label class="check"><input type="checkbox" id="onlyFav"> 只看收藏</label>
+    </div>
+    <details class="subs">
+      <summary>我的订阅：关注词 / 屏蔽词 / 价格上限（保存在本机浏览器，改完立刻生效）</summary>
+      <div class="subs-grid">
+        <label>关注词（逗号分隔，命中的排前面并标★）
+          <input id="watchWords" type="text" placeholder="如：显卡, 话费, Epic">
+        </label>
+        <label>屏蔽词（逗号分隔，命中的直接隐藏）
+          <input id="blockWords" type="text" placeholder="如：抽奖, 邀请, 返利">
+        </label>
+        <label>价格上限（元，仅过滤有明确人民币价格的条目）
+          <input id="priceCap" type="number" min="0" step="1" placeholder="不限">
+        </label>
+      </div>
+    </details>
+  </section>
+
+  <section id="content" aria-live="polite"></section>
+
+  <section class="panel" aria-label="信息源目录">
+    <div class="panel-head">
+      <h2>📡 信息源目录</h2>
+      <span class="hint">抓取失败会如实标被拦/失败，不把失败说成「今日无好价」</span>
+    </div>
+    <div id="sources"></div>
+  </section>
+
+  <footer class="foot">
+    <p>本站只读聚合公开线报，不下单、不领券、不收集账号。价格、优惠码、截止时间以原文和商家官方页面为准；标「待核实」的条目行动前务必核对。要求填个人信息才解锁的优惠码请当风险处理。</p>
+    <p>数据约每 6 小时自动刷新 · 分类口径：类目 × 获取方式 · 真福利精选只收官方源已核实的直接免费或可领取福利</p>
+  </footer>
+</main>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
