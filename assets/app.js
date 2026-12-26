@@ -194,7 +194,7 @@ function renderOverview() {
     [failed ? `${failed} 个源异常` : "全部正常", "信息源状态"],
   ].map(([n, label]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(label)}</span></div>`).join("");
   document.getElementById("meta").textContent =
-    `数据更新：${fmtTime(state.data.generated_at)}（北京时间）· 约每 6 小时自动刷新`;
+    `数据更新：${fmtTime(state.data.generated_at)}（北京时间）· 每天早上 8 点（北京时间）自动刷新`;
 }
 
 function renderPicks() {
